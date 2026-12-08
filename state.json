@@ -1,41 +1,7 @@
 {
- "ALDX": {
-  "name": "Aldeyra Therapeutics, Inc.",
-  "market_cap": 52968901.2392512,
-  "areas": [
-   "Oncology"
-  ],
-  "trials": {
-   "NCT07402876": {
-    "status": "RECRUITING",
-    "title": "A Clinical Trial Evaluating Patients With Primary Vitreoretinal Lymphoma",
-    "area": "Oncology",
-    "primary_completion": "2029-12",
-    "pc_type": "ESTIMATED",
-    "has_results": false
-   }
-  }
- },
- "CRBP": {
-  "name": "Corbus Pharmaceuticals Holdings, Inc.",
-  "market_cap": 61820280.0,
-  "areas": [
-   "Oncology"
-  ],
-  "trials": {
-   "NCT07768189": {
-    "status": "RECRUITING",
-    "title": "A Study to Evaluate CRB-701 Compared to Investigator's Choice Therapy in Previously Treated Oropharyngeal Squamous Cell Carcinoma",
-    "area": "Oncology",
-    "primary_completion": "2027-12",
-    "pc_type": "ESTIMATED",
-    "has_results": false
-   }
-  }
- },
  "KZIA": {
   "name": "KAZIA THERAPEUTICS LTD",
-  "market_cap": 62619406.7379508,
+  "market_cap": 55077655.14155722,
   "areas": [
    "Oncology"
   ],
@@ -50,18 +16,18 @@
    }
   }
  },
- "MAIA": {
-  "name": "MAIA Biotechnology, Inc.",
-  "market_cap": 72865360.20106745,
+ "CRBP": {
+  "name": "Corbus Pharmaceuticals Holdings, Inc.",
+  "market_cap": 59553538.56173515,
   "areas": [
    "Oncology"
   ],
   "trials": {
-   "NCT06908304": {
+   "NCT07768189": {
     "status": "RECRUITING",
-    "title": "A Phase III Study With THIO + Cemiplimab vs Chemotherapy as 3rd Line Treatment in Advanced/Metastatic NSCLC",
+    "title": "A Study to Evaluate CRB-701 Compared to Investigator's Choice Therapy in Previously Treated Oropharyngeal Squamous Cell Carcinoma",
     "area": "Oncology",
-    "primary_completion": "2027-07-31",
+    "primary_completion": "2027-12",
     "pc_type": "ESTIMATED",
     "has_results": false
    }
@@ -69,7 +35,7 @@
  },
  "VRCA": {
   "name": "Verrica Pharmaceuticals Inc.",
-  "market_cap": 76651745.75910759,
+  "market_cap": 68199784.88148904,
   "areas": [
    "Oncology"
   ],
@@ -100,9 +66,26 @@
    }
   }
  },
+ "MAIA": {
+  "name": "MAIA Biotechnology, Inc.",
+  "market_cap": 70395350.23665476,
+  "areas": [
+   "Oncology"
+  ],
+  "trials": {
+   "NCT06908304": {
+    "status": "RECRUITING",
+    "title": "A Phase III Study With THIO + Cemiplimab vs Chemotherapy as 3rd Line Treatment in Advanced/Metastatic NSCLC",
+    "area": "Oncology",
+    "primary_completion": "2027-07-31",
+    "pc_type": "ESTIMATED",
+    "has_results": false
+   }
+  }
+ },
  "HURA": {
   "name": "TuHURA Biosciences, Inc./NV",
-  "market_cap": 76937345.0679549,
+  "market_cap": 75622177.98219717,
   "areas": [
    "Oncology"
   ],
@@ -119,7 +102,7 @@
  },
  "IPHA": {
   "name": "Innate Pharma SA",
-  "market_cap": 89360278.9315719,
+  "market_cap": 86042774.06636971,
   "areas": [
    "Oncology"
   ],
@@ -136,7 +119,7 @@
  },
  "GNLX": {
   "name": "GENELUX Corp",
-  "market_cap": 117276611.71025467,
+  "market_cap": 118237894.47350311,
   "areas": [
    "Oncology"
   ],
@@ -171,7 +154,7 @@
  },
  "TARA": {
   "name": "Protara Therapeutics, Inc.",
-  "market_cap": 199180079.02601314,
+  "market_cap": 192099488.0738325,
   "areas": [
    "Oncology"
   ],
@@ -186,18 +169,18 @@
    }
   }
  },
- "TTRX": {
-  "name": "Turn Therapeutics Inc.",
-  "market_cap": 217066195.48435974,
+ "RNAC": {
+  "name": "Cartesian Therapeutics, Inc.",
+  "market_cap": 195442982.7911954,
   "areas": [
-   "Allergy"
+   "Oncology"
   ],
   "trials": {
-   "NCT07355075": {
-    "status": "RECRUITING",
-    "title": "A Double-Blind, Randomized, Vehicle-Controlled Phase 2 Study to Assess the Efficacy and Safety of GX-03 in Adult Subjects With Moderate to Severe Atopic Dermatitis (Eczema)",
-    "area": "Allergy",
-    "primary_completion": "2027-01-20",
+   "NCT06799247": {
+    "status": "ACTIVE_NOT_RECRUITING",
+    "title": "Investigating an mRNA CAR T-cell Therapy, Known as Descartes-08, as a Potential Approach to Treat Myasthenia Gravis",
+    "area": "Oncology",
+    "primary_completion": "2026-12-30",
     "pc_type": "ESTIMATED",
     "has_results": false
    }
@@ -205,7 +188,7 @@
  },
  "CADL": {
   "name": "Candel Therapeutics, Inc.",
-  "market_cap": 222394234.387475,
+  "market_cap": 199252676.987525,
   "areas": [
    "Oncology"
   ],
@@ -228,18 +211,18 @@
    }
   }
  },
- "RNAC": {
-  "name": "Cartesian Therapeutics, Inc.",
-  "market_cap": 226942358.94539595,
+ "TTRX": {
+  "name": "Turn Therapeutics Inc.",
+  "market_cap": 211868833.47184753,
   "areas": [
-   "Oncology"
+   "Allergy"
   ],
   "trials": {
-   "NCT06799247": {
-    "status": "ACTIVE_NOT_RECRUITING",
-    "title": "Investigating an mRNA CAR T-cell Therapy, Known as Descartes-08, as a Potential Approach to Treat Myasthenia Gravis",
-    "area": "Oncology",
-    "primary_completion": "2026-12-30",
+   "NCT07355075": {
+    "status": "RECRUITING",
+    "title": "A Double-Blind, Randomized, Vehicle-Controlled Phase 2 Study to Assess the Efficacy and Safety of GX-03 in Adult Subjects With Moderate to Severe Atopic Dermatitis (Eczema)",
+    "area": "Allergy",
+    "primary_completion": "2027-01-20",
     "pc_type": "ESTIMATED",
     "has_results": false
    }
@@ -247,7 +230,7 @@
  },
  "IMRX": {
   "name": "Immuneering Corp",
-  "market_cap": 263586051.96733236,
+  "market_cap": 247395247.77659297,
   "areas": [
    "Oncology"
   ],
@@ -262,43 +245,9 @@
    }
   }
  },
- "KYTX": {
-  "name": "Kyverna Therapeutics, Inc.",
-  "market_cap": 293122355.7924843,
-  "areas": [
-   "Oncology"
-  ],
-  "trials": {
-   "NCT06193889": {
-    "status": "RECRUITING",
-    "title": "KYSA-6: A Study of Anti-CD19 Chimeric Antigen Receptor T-Cell Therapy, in Patients With Generalized Myasthenia Gravis",
-    "area": "Oncology",
-    "primary_completion": "2027-09",
-    "pc_type": "ESTIMATED",
-    "has_results": false
-   }
-  }
- },
- "GLSI": {
-  "name": "Greenwich LifeSciences, Inc.",
-  "market_cap": 296940141.1208496,
-  "areas": [
-   "Oncology"
-  ],
-  "trials": {
-   "NCT05232916": {
-    "status": "RECRUITING",
-    "title": "Phase 3 Study to Evaluate the Efficacy and Safety of HER2/Neu Peptide GLSI-100 (GP2 + GM-CSF) in HER2/Neu Positive Subjects",
-    "area": "Oncology",
-    "primary_completion": "2031-12",
-    "pc_type": "ESTIMATED",
-    "has_results": false
-   }
-  }
- },
  "EIKN": {
   "name": "Eikon Therapeutics, Inc.",
-  "market_cap": 313195640.46869516,
+  "market_cap": 273097916.7329645,
   "areas": [
    "Melanoma",
    "Oncology"
@@ -322,9 +271,43 @@
    }
   }
  },
+ "KYTX": {
+  "name": "Kyverna Therapeutics, Inc.",
+  "market_cap": 284498865.0,
+  "areas": [
+   "Oncology"
+  ],
+  "trials": {
+   "NCT06193889": {
+    "status": "RECRUITING",
+    "title": "KYSA-6: A Study of Anti-CD19 Chimeric Antigen Receptor T-Cell Therapy, in Patients With Generalized Myasthenia Gravis",
+    "area": "Oncology",
+    "primary_completion": "2027-09",
+    "pc_type": "ESTIMATED",
+    "has_results": false
+   }
+  }
+ },
+ "GLSI": {
+  "name": "Greenwich LifeSciences, Inc.",
+  "market_cap": 289160708.798584,
+  "areas": [
+   "Oncology"
+  ],
+  "trials": {
+   "NCT05232916": {
+    "status": "RECRUITING",
+    "title": "Phase 3 Study to Evaluate the Efficacy and Safety of HER2/Neu Peptide GLSI-100 (GP2 + GM-CSF) in HER2/Neu Positive Subjects",
+    "area": "Oncology",
+    "primary_completion": "2031-12",
+    "pc_type": "ESTIMATED",
+    "has_results": false
+   }
+  }
+ },
  "AGEN": {
   "name": "AGENUS INC",
-  "market_cap": 351112927.9561043,
+  "market_cap": 322155146.02194786,
   "areas": [
    "Oncology"
   ],
@@ -357,7 +340,7 @@
  },
  "RLMD": {
   "name": "RELMADA THERAPEUTICS, INC.",
-  "market_cap": 401706106.3827348,
+  "market_cap": 403306514.827436,
   "areas": [
    "Oncology"
   ],
@@ -374,7 +357,7 @@
  },
  "ANGO": {
   "name": "ANGIODYNAMICS INC",
-  "market_cap": 463440058.25099945,
+  "market_cap": 456290798.54249954,
   "areas": [
    "Oncology"
   ],
@@ -405,9 +388,26 @@
    }
   }
  },
+ "LYEL": {
+  "name": "Lyell Immunopharma, Inc.",
+  "market_cap": 489360198.8897896,
+  "areas": [
+   "Oncology"
+  ],
+  "trials": {
+   "NCT07188558": {
+    "status": "RECRUITING",
+    "title": "A Study to Investigate Ronde-cel Versus Investigator's Choice CD19 CAR T-Cell Therapy",
+    "area": "Oncology",
+    "primary_completion": "2029-12",
+    "pc_type": "ESTIMATED",
+    "has_results": false
+   }
+  }
+ },
  "OCS": {
   "name": "Oculis Holding AG",
-  "market_cap": 502553889.6245346,
+  "market_cap": 500325218.3754654,
   "areas": [
    "Allergy"
   ],
@@ -424,7 +424,7 @@
  },
  "MYGN": {
   "name": "MYRIAD GENETICS INC",
-  "market_cap": 531408962.1808586,
+  "market_cap": 545797300.7287121,
   "areas": [
    "Allergy",
    "Oncology"
@@ -464,43 +464,9 @@
    }
   }
  },
- "LYEL": {
-  "name": "Lyell Immunopharma, Inc.",
-  "market_cap": 558994354.5887375,
-  "areas": [
-   "Oncology"
-  ],
-  "trials": {
-   "NCT07188558": {
-    "status": "RECRUITING",
-    "title": "A Study to Investigate Ronde-cel Versus Investigator's Choice CD19 CAR T-Cell Therapy",
-    "area": "Oncology",
-    "primary_completion": "2029-12",
-    "pc_type": "ESTIMATED",
-    "has_results": false
-   }
-  }
- },
- "GERN": {
-  "name": "GERON CORP",
-  "market_cap": 637828693.8421187,
-  "areas": [
-   "Oncology"
-  ],
-  "trials": {
-   "NCT04576156": {
-    "status": "ACTIVE_NOT_RECRUITING",
-    "title": "A Study Comparing Imetelstat Versus Best Available Therapy for the Treatment of Intermediate-2 or High-risk Myelofibrosis (MF) Who Have Not Responded to Janus Kinase (JAK)-Inhibitor Treatment",
-    "area": "Oncology",
-    "primary_completion": "2028-06-30",
-    "pc_type": "ESTIMATED",
-    "has_results": false
-   }
-  }
- },
  "AVBP": {
   "name": "ArriVent BioPharma, Inc.",
-  "market_cap": 655331351.5261574,
+  "market_cap": 633090413.9215279,
   "areas": [
    "Oncology"
   ],
@@ -523,18 +489,18 @@
    }
   }
  },
- "BCAX": {
-  "name": "Bicara Therapeutics Inc.",
-  "market_cap": 702376539.1950588,
+ "GERN": {
+  "name": "GERON CORP",
+  "market_cap": 639986868.1537791,
   "areas": [
    "Oncology"
   ],
   "trials": {
-   "NCT06788990": {
-    "status": "RECRUITING",
-    "title": "FORTIFI-HN01: A Study of Ficerafusp Alfa (BCA101) or Placebo in Combination With Pembrolizumab in First-Line PD-L1-pos, R or M HNSCC",
+   "NCT04576156": {
+    "status": "ACTIVE_NOT_RECRUITING",
+    "title": "A Study Comparing Imetelstat Versus Best Available Therapy for the Treatment of Intermediate-2 or High-risk Myelofibrosis (MF) Who Have Not Responded to Janus Kinase (JAK)-Inhibitor Treatment",
     "area": "Oncology",
-    "primary_completion": "2028-04",
+    "primary_completion": "2028-06-30",
     "pc_type": "ESTIMATED",
     "has_results": false
    }
@@ -542,7 +508,7 @@
  },
  "DCTH": {
   "name": "DELCATH SYSTEMS, INC.",
-  "market_cap": 724461542.6411896,
+  "market_cap": 697500736.8588104,
   "areas": [
    "Melanoma",
    "Oncology"
@@ -558,9 +524,26 @@
    }
   }
  },
+ "BCAX": {
+  "name": "Bicara Therapeutics Inc.",
+  "market_cap": 700384941.012353,
+  "areas": [
+   "Oncology"
+  ],
+  "trials": {
+   "NCT06788990": {
+    "status": "RECRUITING",
+    "title": "FORTIFI-HN01: A Study of Ficerafusp Alfa (BCA101) or Placebo in Combination With Pembrolizumab in First-Line PD-L1-pos, R or M HNSCC",
+    "area": "Oncology",
+    "primary_completion": "2028-04",
+    "pc_type": "ESTIMATED",
+    "has_results": false
+   }
+  }
+ },
  "KURA": {
   "name": "Kura Oncology, Inc.",
-  "market_cap": 764430706.0408478,
+  "market_cap": 723085311.2653179,
   "areas": [
    "Oncology"
   ],
@@ -577,7 +560,7 @@
  },
  "AURA": {
   "name": "Aura Biosciences, Inc.",
-  "market_cap": 834155566.261076,
+  "market_cap": 777435014.1043425,
   "areas": [
    "Melanoma",
    "Oncology"
@@ -595,7 +578,7 @@
  },
  "OLMA": {
   "name": "Olema Oncology, Inc.",
-  "market_cap": 836201787.0188274,
+  "market_cap": 832259498.5,
   "areas": [
    "Oncology"
   ],
@@ -618,9 +601,27 @@
    }
   }
  },
+ "ORIC": {
+  "name": "Oric Pharmaceuticals, Inc.",
+  "market_cap": 914598073.423379,
+  "areas": [
+   "Allergy",
+   "Oncology"
+  ],
+  "trials": {
+   "NCT07723248": {
+    "status": "RECRUITING",
+    "title": "A Study to Learn About the Investigational Drug Rinzimetostat (ORIC-944) in Patients With mCRPC Who Were Previously Treated With Abiraterone Acetate (Himalayas-1)",
+    "area": "Allergy",
+    "primary_completion": "2028-03",
+    "pc_type": "ESTIMATED",
+    "has_results": false
+   }
+  }
+ },
  "SNDX": {
   "name": "Syndax Pharmaceuticals Inc",
-  "market_cap": 933142852.8341675,
+  "market_cap": 915587370.3886108,
   "areas": [
    "Oncology"
   ],
@@ -643,27 +644,9 @@
    }
   }
  },
- "ORIC": {
-  "name": "Oric Pharmaceuticals, Inc.",
-  "market_cap": 944738232.5887032,
-  "areas": [
-   "Allergy",
-   "Oncology"
-  ],
-  "trials": {
-   "NCT07723248": {
-    "status": "RECRUITING",
-    "title": "A Study to Learn About the Investigational Drug Rinzimetostat (ORIC-944) in Patients With mCRPC Who Were Previously Treated With Abiraterone Acetate (Himalayas-1)",
-    "area": "Allergy",
-    "primary_completion": "2028-03",
-    "pc_type": "ESTIMATED",
-    "has_results": false
-   }
-  }
- },
  "CRVS": {
   "name": "Corvus Pharmaceuticals, Inc.",
-  "market_cap": 1053992299.7165508,
+  "market_cap": 961625604.2218361,
   "areas": [
    "Oncology"
   ],
@@ -678,9 +661,34 @@
    }
   }
  },
+ "VSTM": {
+  "name": "Verastem, Inc.",
+  "market_cap": 1020719960.4708328,
+  "areas": [
+   "Oncology"
+  ],
+  "trials": {
+   "NCT07963059": {
+    "status": "RECRUITING",
+    "title": "A Phase 3 Study to Evaluate VS-7375 in Participants With Newly Diagnosed Metastatic Pancreatic Ductal Adenocarcinoma",
+    "area": "Oncology",
+    "primary_completion": "2029-03",
+    "pc_type": "ESTIMATED",
+    "has_results": false
+   },
+   "NCT06072781": {
+    "status": "RECRUITING",
+    "title": "A Study of Avutometinib (VS-6766) + Defactinib (VS-6063) in Recurrent Low-Grade Serous Ovarian Cancer",
+    "area": "Oncology",
+    "primary_completion": "2028-10-15",
+    "pc_type": "ESTIMATED",
+    "has_results": false
+   }
+  }
+ },
  "NKTR": {
   "name": "NEKTAR THERAPEUTICS",
-  "market_cap": 1114372214.8685074,
+  "market_cap": 1069550998.4111195,
   "areas": [
    "Allergy"
   ],
@@ -711,34 +719,9 @@
    }
   }
  },
- "VSTM": {
-  "name": "Verastem, Inc.",
-  "market_cap": 1145474587.5883331,
-  "areas": [
-   "Oncology"
-  ],
-  "trials": {
-   "NCT07963059": {
-    "status": "RECRUITING",
-    "title": "A Phase 3 Study to Evaluate VS-7375 in Participants With Newly Diagnosed Metastatic Pancreatic Ductal Adenocarcinoma",
-    "area": "Oncology",
-    "primary_completion": "2029-03",
-    "pc_type": "ESTIMATED",
-    "has_results": false
-   },
-   "NCT06072781": {
-    "status": "RECRUITING",
-    "title": "A Study of Avutometinib (VS-6766) + Defactinib (VS-6063) in Recurrent Low-Grade Serous Ovarian Cancer",
-    "area": "Oncology",
-    "primary_completion": "2028-10-15",
-    "pc_type": "ESTIMATED",
-    "has_results": false
-   }
-  }
- },
  "INBX": {
   "name": "Inhibrx Biosciences, Inc.",
-  "market_cap": 1214756501.0,
+  "market_cap": 1140320344.438507,
   "areas": [
    "Oncology"
   ],
@@ -755,7 +738,7 @@
  },
  "MLTX": {
   "name": "MoonLake Immunotherapeutics",
-  "market_cap": 1297876946.25,
+  "market_cap": 1266387482.5396872,
   "areas": [
    "Oncology"
   ],
@@ -770,9 +753,26 @@
    }
   }
  },
+ "VOR": {
+  "name": "Vor Biopharma Inc.",
+  "market_cap": 1398860041.002411,
+  "areas": [
+   "Oncology"
+  ],
+  "trials": {
+   "NCT06456580": {
+    "status": "ACTIVE_NOT_RECRUITING",
+    "title": "A Study of Telitacicept for the Treatment of Generalized Myasthenia Gravis (UPSTREAM MG)",
+    "area": "Oncology",
+    "primary_completion": "2027-03",
+    "pc_type": "ESTIMATED",
+    "has_results": false
+   }
+  }
+ },
  "NVCR": {
   "name": "NovoCure Ltd",
-  "market_cap": 1383700379.22499,
+  "market_cap": 1420528857.250101,
   "areas": [
    "Oncology"
   ],
@@ -795,26 +795,9 @@
    }
   }
  },
- "VOR": {
-  "name": "Vor Biopharma Inc.",
-  "market_cap": 1411810411.2166443,
-  "areas": [
-   "Oncology"
-  ],
-  "trials": {
-   "NCT06456580": {
-    "status": "ACTIVE_NOT_RECRUITING",
-    "title": "A Study of Telitacicept for the Treatment of Generalized Myasthenia Gravis (UPSTREAM MG)",
-    "area": "Oncology",
-    "primary_completion": "2027-03",
-    "pc_type": "ESTIMATED",
-    "has_results": false
-   }
-  }
- },
  "URGN": {
   "name": "UroGen Pharma Ltd.",
-  "market_cap": 1425820199.6417923,
+  "market_cap": 1453286954.3274288,
   "areas": [
    "Oncology"
   ],
@@ -839,7 +822,7 @@
  },
  "NTLA": {
   "name": "Intellia Therapeutics, Inc.",
-  "market_cap": 1545347249.245514,
+  "market_cap": 1518679057.0059814,
   "areas": [
    "Allergy"
   ],
@@ -854,9 +837,26 @@
    }
   }
  },
+ "PGEN": {
+  "name": "PRECIGEN, INC.",
+  "market_cap": 1591961931.7163944,
+  "areas": [
+   "Oncology"
+  ],
+  "trials": {
+   "NCT07901738": {
+    "status": "NOT_YET_RECRUITING",
+    "title": "Zopapogene Imadenovec for the Treatment of Recurrent Respiratory Papillomatosis in Children",
+    "area": "Oncology",
+    "primary_completion": "2029-01",
+    "pc_type": "ESTIMATED",
+    "has_results": false
+   }
+  }
+ },
  "NRIX": {
   "name": "Nurix Therapeutics, Inc.",
-  "market_cap": 1666059663.5,
+  "market_cap": 1633284698.4622517,
   "areas": [
    "Oncology"
   ],
@@ -871,9 +871,34 @@
    }
   }
  },
+ "GENB": {
+  "name": "Generate Biomedicines, Inc.",
+  "market_cap": 1636945764.277176,
+  "areas": [
+   "Allergy"
+  ],
+  "trials": {
+   "NCT07359846": {
+    "status": "RECRUITING",
+    "title": "A Study to Investigate GB-0895 Adjunctive Therapy in Adults and Adolescents With Severe Uncontrolled Asthma (SOLAIRIA-2)",
+    "area": "Allergy",
+    "primary_completion": "2029-01",
+    "pc_type": "ESTIMATED",
+    "has_results": false
+   },
+   "NCT07276724": {
+    "status": "RECRUITING",
+    "title": "A Study to Investigate GB-0895 Adjunctive Therapy in Adults and Adolescents With Severe Uncontrolled Asthma (SOLAIRIA-1)",
+    "area": "Allergy",
+    "primary_completion": "2028-12",
+    "pc_type": "ESTIMATED",
+    "has_results": false
+   }
+  }
+ },
  "IMCR": {
   "name": "Immunocore Ltd",
-  "market_cap": 1675510115.2885742,
+  "market_cap": 1681195098.1923828,
   "areas": [
    "Melanoma",
    "Oncology"
@@ -905,68 +930,9 @@
    }
   }
  },
- "PGEN": {
-  "name": "PRECIGEN, INC.",
-  "market_cap": 1676221224.8879814,
-  "areas": [
-   "Oncology"
-  ],
-  "trials": {
-   "NCT07901738": {
-    "status": "NOT_YET_RECRUITING",
-    "title": "Zopapogene Imadenovec for the Treatment of Recurrent Respiratory Papillomatosis in Children",
-    "area": "Oncology",
-    "primary_completion": "2029-01",
-    "pc_type": "ESTIMATED",
-    "has_results": false
-   }
-  }
- },
- "GENB": {
-  "name": "Generate Biomedicines, Inc.",
-  "market_cap": 1709239828.292118,
-  "areas": [
-   "Allergy"
-  ],
-  "trials": {
-   "NCT07359846": {
-    "status": "RECRUITING",
-    "title": "A Study to Investigate GB-0895 Adjunctive Therapy in Adults and Adolescents With Severe Uncontrolled Asthma (SOLAIRIA-2)",
-    "area": "Allergy",
-    "primary_completion": "2029-01",
-    "pc_type": "ESTIMATED",
-    "has_results": false
-   },
-   "NCT07276724": {
-    "status": "RECRUITING",
-    "title": "A Study to Investigate GB-0895 Adjunctive Therapy in Adults and Adolescents With Severe Uncontrolled Asthma (SOLAIRIA-1)",
-    "area": "Allergy",
-    "primary_completion": "2028-12",
-    "pc_type": "ESTIMATED",
-    "has_results": false
-   }
-  }
- },
- "WGS": {
-  "name": "GeneDx Holdings Corp.",
-  "market_cap": 1811237761.136879,
-  "areas": [
-   "Oncology"
-  ],
-  "trials": {
-   "NCT06472245": {
-    "status": "RECRUITING",
-    "title": "Trial of Therapeutic Cancer Vaccine OSE2101 in Patients With Non-Small Cell Lung Cancer and Secondary Resistance to Immune Checkpoint Inhibitor",
-    "area": "Oncology",
-    "primary_completion": "2028-05-01",
-    "pc_type": "ESTIMATED",
-    "has_results": false
-   }
-  }
- },
  "ADRX": {
   "name": "ADARx Pharmaceuticals, Inc.",
-  "market_cap": 1823572471.9830666,
+  "market_cap": 1787990603.1966133,
   "areas": [
    "Allergy"
   ],
@@ -989,34 +955,9 @@
    }
   }
  },
- "BCRX": {
-  "name": "BIOCRYST PHARMACEUTICALS INC",
-  "market_cap": 1942866810.6460834,
-  "areas": [
-   "Allergy"
-  ],
-  "trials": {
-   "NCT05453968": {
-    "status": "ACTIVE_NOT_RECRUITING",
-    "title": "Berotralstat Treatment in Children With Hereditary Angioedema",
-    "area": "Allergy",
-    "primary_completion": "2024-09-11",
-    "pc_type": "ACTUAL",
-    "has_results": true
-   },
-   "NCT04933721": {
-    "status": "ENROLLING_BY_INVITATION",
-    "title": "Open-label Berotralstat Access to HAE Patients Previously Enrolled in Berotralstat Studies",
-    "area": "Allergy",
-    "primary_completion": "2031-08",
-    "pc_type": "ESTIMATED",
-    "has_results": false
-   }
-  }
- },
  "NUVB": {
   "name": "Nuvation Bio Inc.",
-  "market_cap": 1943362137.5896626,
+  "market_cap": 1849812342.320675,
   "areas": [
    "Oncology"
   ],
@@ -1055,9 +996,51 @@
    }
   }
  },
+ "BCRX": {
+  "name": "BIOCRYST PHARMACEUTICALS INC",
+  "market_cap": 1911733524.5016532,
+  "areas": [
+   "Allergy"
+  ],
+  "trials": {
+   "NCT05453968": {
+    "status": "ACTIVE_NOT_RECRUITING",
+    "title": "Berotralstat Treatment in Children With Hereditary Angioedema",
+    "area": "Allergy",
+    "primary_completion": "2024-09-11",
+    "pc_type": "ACTUAL",
+    "has_results": true
+   },
+   "NCT04933721": {
+    "status": "ENROLLING_BY_INVITATION",
+    "title": "Open-label Berotralstat Access to HAE Patients Previously Enrolled in Berotralstat Studies",
+    "area": "Allergy",
+    "primary_completion": "2031-08",
+    "pc_type": "ESTIMATED",
+    "has_results": false
+   }
+  }
+ },
+ "WGS": {
+  "name": "GeneDx Holdings Corp.",
+  "market_cap": 1947612695.7556686,
+  "areas": [
+   "Oncology"
+  ],
+  "trials": {
+   "NCT06472245": {
+    "status": "RECRUITING",
+    "title": "Trial of Therapeutic Cancer Vaccine OSE2101 in Patients With Non-Small Cell Lung Cancer and Secondary Resistance to Immune Checkpoint Inhibitor",
+    "area": "Oncology",
+    "primary_completion": "2028-05-01",
+    "pc_type": "ESTIMATED",
+    "has_results": false
+   }
+  }
+ },
  "AGIO": {
   "name": "AGIOS PHARMACEUTICALS, INC.",
-  "market_cap": 1948000314.817543,
+  "market_cap": 1957569849.8513145,
   "areas": [
    "Oncology"
   ],
@@ -1072,26 +1055,9 @@
    }
   }
  },
- "BHVN": {
-  "name": "Biohaven Ltd.",
-  "market_cap": 2155231146.3926296,
-  "areas": [
-   "Oncology"
-  ],
-  "trials": {
-   "NCT03970447": {
-    "status": "RECRUITING",
-    "title": "A Trial to Evaluate Multiple Regimens in Newly Diagnosed and Recurrent Glioblastoma",
-    "area": "Oncology",
-    "primary_completion": "2028-06",
-    "pc_type": "ESTIMATED",
-    "has_results": false
-   }
-  }
- },
  "IMNM": {
   "name": "Immunome Inc.",
-  "market_cap": 2334302137.159504,
+  "market_cap": 2239843647.635744,
   "areas": [
    "Oncology"
   ],
@@ -1108,7 +1074,7 @@
  },
  "CLDX": {
   "name": "Celldex Therapeutics, Inc.",
-  "market_cap": 2365384192.8874645,
+  "market_cap": 2268381006.96237,
   "areas": [
    "Allergy"
   ],
@@ -1149,7 +1115,7 @@
  },
  "PVLA": {
   "name": "PALVELLA THERAPEUTICS, INC.",
-  "market_cap": 2440258919.941223,
+  "market_cap": 2294220677.2695923,
   "areas": [
    "Oncology"
   ],
@@ -1164,9 +1130,26 @@
    }
   }
  },
+ "BHVN": {
+  "name": "Biohaven Ltd.",
+  "market_cap": 2314220478.8205185,
+  "areas": [
+   "Oncology"
+  ],
+  "trials": {
+   "NCT03970447": {
+    "status": "RECRUITING",
+    "title": "A Trial to Evaluate Multiple Regimens in Newly Diagnosed and Recurrent Glioblastoma",
+    "area": "Oncology",
+    "primary_completion": "2028-06",
+    "pc_type": "ESTIMATED",
+    "has_results": false
+   }
+  }
+ },
  "VCYT": {
   "name": "VERACYTE, INC.",
-  "market_cap": 2441038270.0,
+  "market_cap": 2381323633.2697296,
   "areas": [
    "Oncology"
   ],
@@ -1191,7 +1174,7 @@
  },
  "LKFT": {
   "name": "Lakefront Biotherapeutics NV",
-  "market_cap": 2477227716.212105,
+  "market_cap": 2485519226.1968384,
   "areas": [
    "Oncology"
   ],
@@ -1208,7 +1191,7 @@
  },
  "REPL": {
   "name": "Replimune, Inc.",
-  "market_cap": 2495620707.6269684,
+  "market_cap": 2550130831.436516,
   "areas": [
    "Melanoma",
    "Oncology"
@@ -1234,7 +1217,7 @@
  },
  "IDYA": {
   "name": "IDEAYA Biosciences, Inc.",
-  "market_cap": 2830250254.5132637,
+  "market_cap": 2747092860.995579,
   "areas": [
    "Melanoma",
    "Oncology"
@@ -1268,7 +1251,7 @@
  },
  "RCUS": {
   "name": "Arcus Biosciences, Inc.",
-  "market_cap": 2851734154.212448,
+  "market_cap": 2771819319.5,
   "areas": [
    "Oncology"
   ],
@@ -1317,7 +1300,7 @@
  },
  "IOVA": {
   "name": "IOVANCE BIOTHERAPEUTICS, INC.",
-  "market_cap": 3296417950.875,
+  "market_cap": 3183067491.82668,
   "areas": [
    "Melanoma",
    "Oncology"
@@ -1335,7 +1318,7 @@
  },
  "CELC": {
   "name": "Celcuity Inc.",
-  "market_cap": 3708913771.27771,
+  "market_cap": 3523830668.133774,
   "areas": [
    "Oncology"
   ],
@@ -1358,26 +1341,9 @@
    }
   }
  },
- "ARQT": {
-  "name": "Arcutis Biotherapeutics, Inc.",
-  "market_cap": 3790489662.413767,
-  "areas": [
-   "Allergy"
-  ],
-  "trials": {
-   "NCT07916480": {
-    "status": "RECRUITING",
-    "title": "Roflumilast Cream 0.3% for Moderate to Severe Atopic Dermatitis",
-    "area": "Allergy",
-    "primary_completion": "2028-04-27",
-    "pc_type": "ESTIMATED",
-    "has_results": false
-   }
-  }
- },
  "SLS": {
   "name": "SELLAS Life Sciences Group, Inc.",
-  "market_cap": 3937623257.2667427,
+  "market_cap": 3749807256.5334854,
   "areas": [
    "Oncology"
   ],
@@ -1392,9 +1358,26 @@
    }
   }
  },
+ "ARQT": {
+  "name": "Arcutis Biotherapeutics, Inc.",
+  "market_cap": 3786063755.5542736,
+  "areas": [
+   "Allergy"
+  ],
+  "trials": {
+   "NCT07916480": {
+    "status": "RECRUITING",
+    "title": "Roflumilast Cream 0.3% for Moderate to Severe Atopic Dermatitis",
+    "area": "Allergy",
+    "primary_completion": "2028-04-27",
+    "pc_type": "ESTIMATED",
+    "has_results": false
+   }
+  }
+ },
  "ELVN": {
   "name": "Enliven Therapeutics, Inc.",
-  "market_cap": 3939915380.390274,
+  "market_cap": 3855648920.561096,
   "areas": [
    "Oncology"
   ],
@@ -1411,7 +1394,7 @@
  },
  "RLAY": {
   "name": "Relay Therapeutics, Inc.",
-  "market_cap": 4414770109.452782,
+  "market_cap": 4251260152.226391,
   "areas": [
    "Oncology"
   ],
@@ -1428,7 +1411,7 @@
  },
  "GRFS": {
   "name": "Grifols SA",
-  "market_cap": 4642039084.341467,
+  "market_cap": 4798588798.573852,
   "areas": [
    "Oncology"
   ],
@@ -1445,7 +1428,7 @@
  },
  "IONS": {
   "name": "IONIS PHARMACEUTICALS INC",
-  "market_cap": 5084622017.357445,
+  "market_cap": 4933066001.77021,
   "areas": [
    "Allergy",
    "Oncology"
@@ -1479,7 +1462,7 @@
  },
  "IBRX": {
   "name": "ImmunityBio, Inc.",
-  "market_cap": 5749980147.764593,
+  "market_cap": 5414874873.896976,
   "areas": [
    "Oncology"
   ],
@@ -1504,7 +1487,7 @@
  },
  "ERAS": {
   "name": "Erasca, Inc.",
-  "market_cap": 6689229101.529053,
+  "market_cap": 6594471377.950195,
   "areas": [
    "Melanoma",
    "Oncology"
@@ -1522,7 +1505,7 @@
  },
  "COGT": {
   "name": "Cogent Biosciences, Inc.",
-  "market_cap": 7024155841.393875,
+  "market_cap": 6693566780.835571,
   "areas": [
    "Oncology"
   ],
@@ -1539,7 +1522,7 @@
  },
  "CGON": {
   "name": "CG Oncology, Inc.",
-  "market_cap": 7567098672.55188,
+  "market_cap": 7556380157.31015,
   "areas": [
    "Oncology"
   ],
@@ -1564,7 +1547,7 @@
  },
  "IMVT": {
   "name": "Immunovant, Inc.",
-  "market_cap": 7867118894.059113,
+  "market_cap": 7754332744.881775,
   "areas": [
    "Oncology"
   ],
@@ -1579,9 +1562,26 @@
    }
   }
  },
+ "CORT": {
+  "name": "CORCEPT THERAPEUTICS INC",
+  "market_cap": 7838315767.174477,
+  "areas": [
+   "Oncology"
+  ],
+  "trials": {
+   "NCT05257408": {
+    "status": "ACTIVE_NOT_RECRUITING",
+    "title": "Relacorilant in Combination With Nab-Paclitaxel in Advanced, Platinum-Resistant, High-Grade Epithelial Ovarian, Primary Peritoneal, or Fallopian-Tube Cancer",
+    "area": "Oncology",
+    "primary_completion": "2025-03-31",
+    "pc_type": "ACTUAL",
+    "has_results": true
+   }
+  }
+ },
  "AXSM": {
   "name": "Axsome Therapeutics, Inc.",
-  "market_cap": 7942334478.239136,
+  "market_cap": 7928395514.318619,
   "areas": [
    "Allergy"
   ],
@@ -1604,26 +1604,9 @@
    }
   }
  },
- "CORT": {
-  "name": "CORCEPT THERAPEUTICS INC",
-  "market_cap": 8156794780.172455,
-  "areas": [
-   "Oncology"
-  ],
-  "trials": {
-   "NCT05257408": {
-    "status": "ACTIVE_NOT_RECRUITING",
-    "title": "Relacorilant in Combination With Nab-Paclitaxel in Advanced, Platinum-Resistant, High-Grade Epithelial Ovarian, Primary Peritoneal, or Fallopian-Tube Cancer",
-    "area": "Oncology",
-    "primary_completion": "2025-03-31",
-    "pc_type": "ACTUAL",
-    "has_results": true
-   }
-  }
- },
  "PTGX": {
   "name": "Protagonist Therapeutics, Inc",
-  "market_cap": 9527805289.52716,
+  "market_cap": 9439363567.978271,
   "areas": [
    "Oncology"
   ],
@@ -1648,7 +1631,7 @@
  },
  "HALO": {
   "name": "HALOZYME THERAPEUTICS, INC.",
-  "market_cap": 11233405160.827637,
+  "market_cap": 11532111673.965454,
   "areas": [
    "Melanoma",
    "Oncology"
@@ -1666,7 +1649,7 @@
  },
  "JAZZ": {
   "name": "Jazz Pharmaceuticals",
-  "market_cap": 16710977562.61267,
+  "market_cap": 16366924204.714783,
   "areas": [
    "Oncology"
   ],
@@ -1747,7 +1730,7 @@
  },
  "EXEL": {
   "name": "EXELIXIS, INC.",
-  "market_cap": 17036840614.433784,
+  "market_cap": 16939235884.102707,
   "areas": [
    "Oncology"
   ],
@@ -1852,7 +1835,7 @@
  },
  "GH": {
   "name": "Guardant Health, Inc.",
-  "market_cap": 22298510416.51497,
+  "market_cap": 21952855741.254044,
   "areas": [
    "Oncology"
   ],
@@ -1877,7 +1860,7 @@
  },
  "SMMT": {
   "name": "Summit Therapeutics Inc.",
-  "market_cap": 22889244004.34859,
+  "market_cap": 22785273840.768566,
   "areas": [
    "Oncology"
   ],
@@ -1934,7 +1917,7 @@
  },
  "BNTX": {
   "name": "BioNTech SE",
-  "market_cap": 24075709875.424652,
+  "market_cap": 24056471002.753296,
   "areas": [
    "Oncology"
   ],
@@ -2047,7 +2030,7 @@
  },
  "INCY": {
   "name": "INCYTE CORP",
-  "market_cap": 24502703676.70578,
+  "market_cap": 24482320738.52948,
   "areas": [
    "Allergy",
    "Oncology"
@@ -2129,7 +2112,7 @@
  },
  "RVMD": {
   "name": "Revolution Medicines, Inc.",
-  "market_cap": 40385020296.85886,
+  "market_cap": 39944864627.46771,
   "areas": [
    "Oncology"
   ],
@@ -2194,7 +2177,7 @@
  },
  "NTRA": {
   "name": "Natera, Inc.",
-  "market_cap": 43858791913.242584,
+  "market_cap": 44034971875.23517,
   "areas": [
    "Oncology"
   ],
@@ -2243,7 +2226,7 @@
  },
  "VEEV": {
   "name": "VEEVA SYSTEMS INC",
-  "market_cap": 44091019217.855835,
+  "market_cap": 45483436316.06903,
   "areas": [
    "Oncology"
   ],
@@ -2275,8 +2258,8 @@
   }
  },
  "ONC": {
-  "name": "BeiGene",
-  "market_cap": 51221259878.97745,
+  "name": "BeOne Medicines Ltd.",
+  "market_cap": 51701007319.23547,
   "areas": [
    "Allergy",
    "Oncology"
@@ -2446,7 +2429,7 @@
  },
  "TAK": {
   "name": "TAKEDA PHARMACEUTICAL CO LTD",
-  "market_cap": 73674341423.3805,
+  "market_cap": 73386800134.41779,
   "areas": [
    "Oncology"
   ],
@@ -2511,7 +2494,7 @@
  },
  "MRNA": {
   "name": "ModernaTX, Inc.",
-  "market_cap": 103732677385.06165,
+  "market_cap": 104550019657.31506,
   "areas": [
    "Melanoma",
    "Oncology"
@@ -2553,7 +2536,7 @@
  },
  "REGN": {
   "name": "Regeneron Pharmaceuticals",
-  "market_cap": 105186817257.23175,
+  "market_cap": 107092325052.104,
   "areas": [
    "Allergy",
    "Melanoma",
@@ -2828,7 +2811,7 @@
  },
  "SNY": {
   "name": "Sanofi",
-  "market_cap": 129209256639.78378,
+  "market_cap": 129473382338.2883,
   "areas": [
    "Allergy",
    "Oncology"
@@ -3006,7 +2989,7 @@
  },
  "BMY": {
   "name": "Bristol-Myers Squibb",
-  "market_cap": 131409164741.38504,
+  "market_cap": 132231917397.83392,
   "areas": [
    "Allergy",
    "Melanoma",
@@ -3313,7 +3296,7 @@
  },
  "PFE": {
   "name": "PFIZER INC",
-  "market_cap": 164089096716.90536,
+  "market_cap": 164839770393.22433,
   "areas": [
    "Allergy",
    "Melanoma",
@@ -3700,7 +3683,7 @@
  },
  "GILD": {
   "name": "GILEAD SCIENCES, INC.",
-  "market_cap": 216184816456.00217,
+  "market_cap": 215012706307.3261,
   "areas": [
    "Oncology"
   ],
@@ -3821,7 +3804,7 @@
  },
  "AMGN": {
   "name": "AMGEN INC",
-  "market_cap": 262212259174.73877,
+  "market_cap": 260319068959.73877,
   "areas": [
    "Allergy",
    "Melanoma",
@@ -4016,7 +3999,7 @@
  },
  "AZN": {
   "name": "AstraZeneca",
-  "market_cap": 292977414203.50146,
+  "market_cap": 293590036056.24634,
   "areas": [
    "Allergy",
    "Oncology"
@@ -4078,19 +4061,19 @@
     "pc_type": "ESTIMATED",
     "has_results": false
    },
-   "NCT07816666": {
-    "status": "RECRUITING",
-    "title": "Torvutatug Samrotecan With or Without Bevacizumab as Maintenance Treatment of Platinum-sensitive Relapsed Epithelial Ovarian Cancer",
-    "area": "Allergy",
-    "primary_completion": "2028-09-29",
-    "pc_type": "ESTIMATED",
-    "has_results": false
-   },
    "NCT07735637": {
     "status": "RECRUITING",
     "title": "A Phase III, Multicentre Study to Evaluate Consolidation Treatment With AZD0120 Compared With ASCT, in Participants With Newly Diagnosed Multiple Myeloma Who Are Transplant Eligible (DURGA-6).",
     "area": "Oncology",
     "primary_completion": "2028-11-02",
+    "pc_type": "ESTIMATED",
+    "has_results": false
+   },
+   "NCT07816666": {
+    "status": "RECRUITING",
+    "title": "Torvutatug Samrotecan With or Without Bevacizumab as Maintenance Treatment of Platinum-sensitive Relapsed Epithelial Ovarian Cancer",
+    "area": "Allergy",
+    "primary_completion": "2028-09-29",
     "pc_type": "ESTIMATED",
     "has_results": false
    },
@@ -4726,19 +4709,19 @@
     "pc_type": "ACTUAL",
     "has_results": false
    },
-   "NCT05197192": {
-    "status": "RECRUITING",
-    "title": "A Phase-3-trial of Acalabrutinib, Obinutuzumab & Venetoclax Compared to Obinutuzumab and Venetoclax in Previously Untreated Patients With High Risk CLL",
-    "area": "Oncology",
-    "primary_completion": "2028-05",
-    "pc_type": "ESTIMATED",
-    "has_results": false
-   },
    "NCT05303532": {
     "status": "ENROLLING_BY_INVITATION",
     "title": "Roll Over StudY for Patients Who Have Completed a Previous Oncology Study With Durvalumab",
     "area": "Oncology",
     "primary_completion": "2026-12-31",
+    "pc_type": "ESTIMATED",
+    "has_results": false
+   },
+   "NCT05197192": {
+    "status": "RECRUITING",
+    "title": "A Phase-3-trial of Acalabrutinib, Obinutuzumab & Venetoclax Compared to Obinutuzumab and Venetoclax in Previously Untreated Patients With High Risk CLL",
+    "area": "Oncology",
+    "primary_completion": "2028-05",
     "pc_type": "ESTIMATED",
     "has_results": false
    },
@@ -4806,19 +4789,19 @@
     "pc_type": "ESTIMATED",
     "has_results": false
    },
-   "NCT05048797": {
-    "status": "ACTIVE_NOT_RECRUITING",
-    "title": "A Study to Investigate the Efficacy and Safety of Trastuzumab Deruxtecan as the First Treatment Option for Unresectable, Locally Advanced/Metastatic Non-Small Cell Lung Cancer With HER2 Mutations",
-    "area": "Oncology",
-    "primary_completion": "2026-06-09",
-    "pc_type": "ACTUAL",
-    "has_results": false
-   },
    "NCT05043090": {
     "status": "ACTIVE_NOT_RECRUITING",
     "title": "Savolitinib Plus Durvalumab Versus Sunitinib and Durvalumab Monotherapy in MET-Driven, Unresectable and Locally Advanced or Metastatic PRCC",
     "area": "Oncology",
     "primary_completion": "2025-12-31",
+    "pc_type": "ACTUAL",
+    "has_results": false
+   },
+   "NCT05048797": {
+    "status": "ACTIVE_NOT_RECRUITING",
+    "title": "A Study to Investigate the Efficacy and Safety of Trastuzumab Deruxtecan as the First Treatment Option for Unresectable, Locally Advanced/Metastatic Non-Small Cell Lung Cancer With HER2 Mutations",
+    "area": "Oncology",
+    "primary_completion": "2026-06-09",
     "pc_type": "ACTUAL",
     "has_results": false
    },
@@ -4925,14 +4908,6 @@
     "primary_completion": "2026-06-26",
     "pc_type": "ACTUAL",
     "has_results": false
-   },
-   "NCT04656652": {
-    "status": "ACTIVE_NOT_RECRUITING",
-    "title": "Study of DS-1062a Versus Docetaxel in Previously Treated Advanced or Metastatic Non-small Cell Lung Cancer With or Without Actionable Genomic Alterations (TROPION-LUNG01)",
-    "area": "Oncology",
-    "primary_completion": "2024-05-10",
-    "pc_type": "ACTUAL",
-    "has_results": true
    },
    "NCT04351555": {
     "status": "ACTIVE_NOT_RECRUITING",
@@ -5142,14 +5117,6 @@
     "pc_type": "ACTUAL",
     "has_results": true
    },
-   "NCT03703297": {
-    "status": "ACTIVE_NOT_RECRUITING",
-    "title": "Study of Durvalumab + Tremelimumab, Durvalumab, and Placebo in Limited Stage Small-Cell Lung Cancer in Patients Who Have Not Progressed Following Concurrent Chemoradiation Therapy",
-    "area": "Oncology",
-    "primary_completion": "2024-01-15",
-    "pc_type": "ACTUAL",
-    "has_results": true
-   },
    "NCT03682068": {
     "status": "ACTIVE_NOT_RECRUITING",
     "title": "Study of Durvalumab Given With Chemotherapy, Durvalumab in Combination With Tremelimumab Given With Chemotherapy, or Chemotherapy in Patients With Unresectable Urothelial Cancer",
@@ -5158,13 +5125,13 @@
     "pc_type": "ACTUAL",
     "has_results": false
    },
-   "NCT03288532": {
-    "status": "RECRUITING",
-    "title": "Renal Adjuvant MultiPle Arm Randomised Trial",
+   "NCT03703297": {
+    "status": "ACTIVE_NOT_RECRUITING",
+    "title": "Study of Durvalumab + Tremelimumab, Durvalumab, and Placebo in Limited Stage Small-Cell Lung Cancer in Patients Who Have Not Progressed Following Concurrent Chemoradiation Therapy",
     "area": "Oncology",
-    "primary_completion": "2024-07-01",
-    "pc_type": "ESTIMATED",
-    "has_results": false
+    "primary_completion": "2024-01-15",
+    "pc_type": "ACTUAL",
+    "has_results": true
    },
    "NCT03521154": {
     "status": "ACTIVE_NOT_RECRUITING",
@@ -5173,6 +5140,14 @@
     "primary_completion": "2024-01-05",
     "pc_type": "ACTUAL",
     "has_results": true
+   },
+   "NCT03288532": {
+    "status": "RECRUITING",
+    "title": "Renal Adjuvant MultiPle Arm Randomised Trial",
+    "area": "Oncology",
+    "primary_completion": "2024-07-01",
+    "pc_type": "ESTIMATED",
+    "has_results": false
    },
    "NCT03528694": {
     "status": "ACTIVE_NOT_RECRUITING",
@@ -5346,7 +5321,7 @@
  },
  "NVS": {
   "name": "NOVARTIS AG",
-  "market_cap": 294502512088.9226,
+  "market_cap": 296570557205.7113,
   "areas": [
    "Allergy",
    "Oncology"
@@ -5517,7 +5492,7 @@
     "title": "24 Weeks Double-blind Randomized Placebo-controlled Trial to Evaluate Efficacy, PK, Safety of LOU064 in Adolescents (12 - <18) With CSU and Inadequate Response to H1-antihistamine Followed by Optional 3 Years Open-label Extension and an Optional 3 Years Safety Long-term Treatment-free Follow-up",
     "area": "Allergy",
     "primary_completion": "2026-11-03",
-    "pc_type": "ESTIMATED",
+    "pc_type": "ACTUAL",
     "has_results": false
    },
    "NCT05562466": {
@@ -5660,7 +5635,7 @@
  },
  "MRK": {
   "name": "Merck Sharp & Dohme LLC",
-  "market_cap": 356819674423.119,
+  "market_cap": 352653403191.7328,
   "areas": [
    "Allergy",
    "Melanoma",
@@ -6123,19 +6098,19 @@
     "pc_type": "ESTIMATED",
     "has_results": false
    },
-   "NCT06132958": {
-    "status": "ACTIVE_NOT_RECRUITING",
-    "title": "Sacituzumab Tirumotecan (MK-2870) in Post Platinum and Post Immunotherapy Endometrial Cancer (MK-2870-005)",
-    "area": "Oncology",
-    "primary_completion": "2028-01-10",
-    "pc_type": "ESTIMATED",
-    "has_results": false
-   },
    "NCT06077760": {
     "status": "ACTIVE_NOT_RECRUITING",
     "title": "A Study of Intismeran Autogene (V940) Plus Pembrolizumab (MK-3475) Versus Placebo Plus Pembrolizumab in Participants With Non-small Cell Lung Cancer (V940-002)",
     "area": "Oncology",
     "primary_completion": "2030-06-25",
+    "pc_type": "ESTIMATED",
+    "has_results": false
+   },
+   "NCT06132958": {
+    "status": "ACTIVE_NOT_RECRUITING",
+    "title": "Sacituzumab Tirumotecan (MK-2870) in Post Platinum and Post Immunotherapy Endometrial Cancer (MK-2870-005)",
+    "area": "Oncology",
+    "primary_completion": "2028-01-10",
     "pc_type": "ESTIMATED",
     "has_results": false
    },
@@ -6443,14 +6418,6 @@
     "pc_type": "ACTUAL",
     "has_results": true
    },
-   "NCT04195750": {
-    "status": "ACTIVE_NOT_RECRUITING",
-    "title": "A Study of Belzutifan (MK-6482) Versus Everolimus in Participants With Advanced Renal Cell Carcinoma (MK-6482-005)",
-    "area": "Oncology",
-    "primary_completion": "2024-04-15",
-    "pc_type": "ACTUAL",
-    "has_results": true
-   },
    "NCT04199689": {
     "status": "ACTIVE_NOT_RECRUITING",
     "title": "Efficacy Against Oral Persistent Infection, Immunogenicity and Safety of the 9-valent Human Papillomavirus Vaccine (9vHPV) in Men Aged 20-45 Years (V503-049)",
@@ -6458,6 +6425,14 @@
     "primary_completion": "2027-01-15",
     "pc_type": "ESTIMATED",
     "has_results": false
+   },
+   "NCT04195750": {
+    "status": "ACTIVE_NOT_RECRUITING",
+    "title": "A Study of Belzutifan (MK-6482) Versus Everolimus in Participants With Advanced Renal Cell Carcinoma (MK-6482-005)",
+    "area": "Oncology",
+    "primary_completion": "2024-04-15",
+    "pc_type": "ACTUAL",
+    "has_results": true
    },
    "NCT03924895": {
     "status": "ACTIVE_NOT_RECRUITING",
@@ -6582,8 +6557,8 @@
   }
  },
  "RHHBY": {
-  "name": "Genentech, Inc.",
-  "market_cap": 381172807916.12683,
+  "name": "Hoffmann-La Roche",
+  "market_cap": 380599135486.15216,
   "areas": [
    "Allergy",
    "Melanoma",
@@ -7018,7 +6993,7 @@
  },
  "ABBV": {
   "name": "AbbVie Inc.",
-  "market_cap": 509736352242.75,
+  "market_cap": 511495121836.281,
   "areas": [
    "Allergy",
    "Oncology"
@@ -7260,7 +7235,7 @@
     "status": "ACTIVE_NOT_RECRUITING",
     "title": "A Study Designed to Evaluate the Safety and Efficacy of Venetoclax Plus Dexamethasone (VenDex) Compared With Pomalidomide Plus Dexamethasone (PomDex) in Participants With t(11;14)-Positive Relapsed or Refractory Multiple Myeloma.",
     "area": "Oncology",
-    "primary_completion": "2026-08",
+    "primary_completion": "2027-06",
     "pc_type": "ESTIMATED",
     "has_results": false
    },
@@ -7284,7 +7259,7 @@
  },
  "JNJ": {
   "name": "Janssen Research & Development, LLC",
-  "market_cap": 643835160027.8116,
+  "market_cap": 644942502179.8936,
   "areas": [
    "Allergy",
    "Oncology"
