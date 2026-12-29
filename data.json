@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28 21:45",
+ "generated": "2026-12-29 19:18",
  "filters": {
   "min_cap": 50000000.0,
   "max_cap": 5000000000000.0,
@@ -13,22 +13,141 @@
  },
  "companies": [
   {
+   "ticker": "MAIA",
+   "name": "MAIA Biotechnology, Inc.",
+   "cik": 1878313,
+   "sponsor_names": [
+    "Maia Biotechnology"
+   ],
+   "market_cap": 63002371.46188736,
+   "cap_bucket": "Micro",
+   "price": 1.0199999809265137,
+   "currency": "USD",
+   "sector": "Biotechnology",
+   "rating": "none",
+   "rating_mean": null,
+   "analyst_count": 2,
+   "target_price": 12.0,
+   "upside_pct": 1076.5,
+   "rating_spread": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "areas": [
+    "Oncology"
+   ],
+   "trial_count": 1,
+   "trials": [
+    {
+     "nct_id": "NCT06908304",
+     "title": "A Phase III Study With THIO + Cemiplimab vs Chemotherapy as 3rd Line Treatment in Advanced/Metastatic NSCLC",
+     "area": "Oncology",
+     "sponsor": "Maia Biotechnology",
+     "sponsor_is_industry": true,
+     "collaborators": [],
+     "is_platform": true,
+     "status": "RECRUITING",
+     "start_date": "2025-12-08",
+     "primary_completion": "2027-07-31",
+     "pc_type": "ESTIMATED",
+     "has_results": false,
+     "results_posted": null,
+     "completion": "2027-12-31",
+     "last_update": "2026-12-11",
+     "conditions": [
+      "Carcinoma, Non-Small -Cell Lung"
+     ],
+     "enrollment": 300,
+     "interventions": [
+      "6-Thio-2'-Deoxyguanosine",
+      "Cemiplimab",
+      "Docetaxel",
+      "Vinorelbine",
+      "Gemcitabine alone"
+     ],
+     "url": "https://clinicaltrials.gov/study/NCT06908304",
+     "role": "lead"
+    }
+   ]
+  },
+  {
+   "ticker": "ALDX",
+   "name": "Aldeyra Therapeutics, Inc.",
+   "cik": 1341235,
+   "sponsor_names": [
+    "Aldeyra Therapeutics, Inc."
+   ],
+   "market_cap": 66090414.12181449,
+   "cap_bucket": "Micro",
+   "price": 1.0950000286102295,
+   "currency": "USD",
+   "sector": "Biotechnology",
+   "rating": "none",
+   "rating_mean": null,
+   "analyst_count": 5,
+   "target_price": 6.6,
+   "upside_pct": 502.7,
+   "rating_spread": [
+    1,
+    4,
+    1,
+    0,
+    0
+   ],
+   "areas": [
+    "Oncology"
+   ],
+   "trial_count": 1,
+   "trials": [
+    {
+     "nct_id": "NCT07402876",
+     "title": "A Clinical Trial Evaluating Patients With Primary Vitreoretinal Lymphoma",
+     "area": "Oncology",
+     "sponsor": "Aldeyra Therapeutics, Inc.",
+     "sponsor_is_industry": true,
+     "collaborators": [],
+     "is_platform": false,
+     "status": "RECRUITING",
+     "start_date": "2027-12",
+     "primary_completion": "2029-12",
+     "pc_type": "ESTIMATED",
+     "has_results": false,
+     "results_posted": null,
+     "completion": "2029-12",
+     "last_update": "2026-11-16",
+     "conditions": [
+      "Primary Vitreoretinal Lymphoma"
+     ],
+     "enrollment": 20,
+     "interventions": [
+      "ICM ADX-2191 injection",
+      "Monthly ADX-2191 injection"
+     ],
+     "url": "https://clinicaltrials.gov/study/NCT07402876",
+     "role": "lead"
+    }
+   ]
+  },
+  {
    "ticker": "VRCA",
    "name": "Verrica Pharmaceuticals Inc.",
    "cik": 1660334,
    "sponsor_names": [
     "Verrica Pharmaceuticals Inc."
    ],
-   "market_cap": 57548934.811703205,
+   "market_cap": 66310116.017873526,
    "cap_bucket": "Micro",
-   "price": 3.3499999046325684,
+   "price": 3.859999895095825,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "strong_buy",
    "rating_mean": 1.0,
    "analyst_count": 6,
    "target_price": 13.66667,
-   "upside_pct": 308.0,
+   "upside_pct": 254.1,
    "rating_spread": [
     0,
     6,
@@ -153,141 +272,22 @@
    ]
   },
   {
-   "ticker": "MAIA",
-   "name": "MAIA Biotechnology, Inc.",
-   "cik": 1878313,
-   "sponsor_names": [
-    "Maia Biotechnology"
-   ],
-   "market_cap": 62384701.73094368,
-   "cap_bucket": "Micro",
-   "price": 1.0099999904632568,
-   "currency": "USD",
-   "sector": "Biotechnology",
-   "rating": "none",
-   "rating_mean": null,
-   "analyst_count": 2,
-   "target_price": 12.0,
-   "upside_pct": 1088.1,
-   "rating_spread": [
-    0,
-    1,
-    0,
-    0,
-    0
-   ],
-   "areas": [
-    "Oncology"
-   ],
-   "trial_count": 1,
-   "trials": [
-    {
-     "nct_id": "NCT06908304",
-     "title": "A Phase III Study With THIO + Cemiplimab vs Chemotherapy as 3rd Line Treatment in Advanced/Metastatic NSCLC",
-     "area": "Oncology",
-     "sponsor": "Maia Biotechnology",
-     "sponsor_is_industry": true,
-     "collaborators": [],
-     "is_platform": true,
-     "status": "RECRUITING",
-     "start_date": "2025-12-08",
-     "primary_completion": "2027-07-31",
-     "pc_type": "ESTIMATED",
-     "has_results": false,
-     "results_posted": null,
-     "completion": "2027-12-31",
-     "last_update": "2026-12-11",
-     "conditions": [
-      "Carcinoma, Non-Small -Cell Lung"
-     ],
-     "enrollment": 300,
-     "interventions": [
-      "6-Thio-2'-Deoxyguanosine",
-      "Cemiplimab",
-      "Docetaxel",
-      "Vinorelbine",
-      "Gemcitabine alone"
-     ],
-     "url": "https://clinicaltrials.gov/study/NCT06908304",
-     "role": "lead"
-    }
-   ]
-  },
-  {
-   "ticker": "ALDX",
-   "name": "Aldeyra Therapeutics, Inc.",
-   "cik": 1341235,
-   "sponsor_names": [
-    "Aldeyra Therapeutics, Inc."
-   ],
-   "market_cap": 66392196.539012074,
-   "cap_bucket": "Micro",
-   "price": 1.100000023841858,
-   "currency": "USD",
-   "sector": "Biotechnology",
-   "rating": "none",
-   "rating_mean": null,
-   "analyst_count": 5,
-   "target_price": 6.6,
-   "upside_pct": 500.0,
-   "rating_spread": [
-    1,
-    4,
-    1,
-    0,
-    0
-   ],
-   "areas": [
-    "Oncology"
-   ],
-   "trial_count": 1,
-   "trials": [
-    {
-     "nct_id": "NCT07402876",
-     "title": "A Clinical Trial Evaluating Patients With Primary Vitreoretinal Lymphoma",
-     "area": "Oncology",
-     "sponsor": "Aldeyra Therapeutics, Inc.",
-     "sponsor_is_industry": true,
-     "collaborators": [],
-     "is_platform": false,
-     "status": "RECRUITING",
-     "start_date": "2027-12",
-     "primary_completion": "2029-12",
-     "pc_type": "ESTIMATED",
-     "has_results": false,
-     "results_posted": null,
-     "completion": "2029-12",
-     "last_update": "2026-11-16",
-     "conditions": [
-      "Primary Vitreoretinal Lymphoma"
-     ],
-     "enrollment": 20,
-     "interventions": [
-      "ICM ADX-2191 injection",
-      "Monthly ADX-2191 injection"
-     ],
-     "url": "https://clinicaltrials.gov/study/NCT07402876",
-     "role": "lead"
-    }
-   ]
-  },
-  {
    "ticker": "KZIA",
    "name": "KAZIA THERAPEUTICS LTD",
    "cik": 1075880,
    "sponsor_names": [
     "Kazia Therapeutics Limited"
    ],
-   "market_cap": 70641530.9535656,
+   "market_cap": 73120178.82974052,
    "cap_bucket": "Micro",
-   "price": 4.559999942779541,
+   "price": 4.71999979019165,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "none",
    "rating_mean": null,
    "analyst_count": 9,
-   "target_price": 27.542269,
-   "upside_pct": 504.0,
+   "target_price": 27.476048,
+   "upside_pct": 482.1,
    "rating_spread": [
     3,
     6,
@@ -348,16 +348,16 @@
    "sponsor_names": [
     "TuHURA Biosciences, Inc."
    ],
-   "market_cap": 74964594.4393183,
+   "market_cap": 75622177.98219717,
    "cap_bucket": "Micro",
-   "price": 1.1399999856948853,
+   "price": 1.149999976158142,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "strong_buy",
    "rating_mean": 1.5,
    "analyst_count": 5,
    "target_price": 7.44,
-   "upside_pct": 552.6,
+   "upside_pct": 547.0,
    "rating_spread": [
     2,
     2,
@@ -401,83 +401,22 @@
    ]
   },
   {
-   "ticker": "IPHA",
-   "name": "Innate Pharma SA",
-   "cik": 1598599,
-   "sponsor_names": [
-    "Innate Pharma"
-   ],
-   "market_cap": 81552420.67090362,
-   "cap_bucket": "Micro",
-   "price": 0.7300999760627747,
-   "currency": "USD",
-   "sector": "Biotechnology",
-   "rating": "none",
-   "rating_mean": null,
-   "analyst_count": 3,
-   "target_price": 5.66667,
-   "upside_pct": 676.1,
-   "rating_spread": [
-    0,
-    2,
-    1,
-    0,
-    0
-   ],
-   "areas": [
-    "Oncology"
-   ],
-   "trial_count": 1,
-   "trials": [
-    {
-     "nct_id": "NCT04590963",
-     "title": "Assessment of Efficacy and Safety of Monalizumab Plus Cetuximab Compared to Placebo Plus Cetuximab in Recurrent or Metastatic Head and Neck Cancer",
-     "area": "Oncology",
-     "sponsor": "AstraZeneca",
-     "sponsor_is_industry": true,
-     "collaborators": [
-      "Innate Pharma"
-     ],
-     "is_platform": false,
-     "status": "ACTIVE_NOT_RECRUITING",
-     "start_date": "2020-10-02",
-     "primary_completion": "2022-05-11",
-     "pc_type": "ACTUAL",
-     "has_results": true,
-     "results_posted": "2023-11-18",
-     "completion": "2027-03-24",
-     "last_update": "2026-12-18",
-     "conditions": [
-      "Squamous Cell Carcinoma of the Head and Neck"
-     ],
-     "enrollment": 370,
-     "interventions": [
-      "Monalizumab",
-      "Cetuximab",
-      "Placebo"
-     ],
-     "url": "https://clinicaltrials.gov/study/NCT04590963",
-     "role": "partner"
-    }
-   ]
-  },
-  {
    "ticker": "GNLX",
    "name": "GENELUX Corp",
    "cik": 1231457,
    "sponsor_names": [
     "Genelux Corporation"
    ],
-   "market_cap": 88438100.16431522,
+   "market_cap": 79065581.76324844,
    "cap_bucket": "Micro",
-   "price": 1.840000033378601,
+   "price": 1.6449999809265137,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "none",
    "rating_mean": null,
    "analyst_count": 6,
    "target_price": 18.83333,
-   "upside_pct": 923.6,
+   "upside_pct": 1044.9,
    "rating_spread": [
     2,
     4,
@@ -528,15 +467,76 @@
    ]
   },
   {
+   "ticker": "IPHA",
+   "name": "Innate Pharma SA",
+   "cik": 1598599,
+   "sponsor_names": [
+    "Innate Pharma"
+   ],
+   "market_cap": 89639529.53275752,
+   "cap_bucket": "Micro",
+   "price": 0.8025000095367432,
+   "currency": "USD",
+   "sector": "Biotechnology",
+   "rating": "none",
+   "rating_mean": null,
+   "analyst_count": 3,
+   "target_price": 5.66667,
+   "upside_pct": 606.1,
+   "rating_spread": [
+    0,
+    2,
+    1,
+    0,
+    0
+   ],
+   "areas": [
+    "Oncology"
+   ],
+   "trial_count": 1,
+   "trials": [
+    {
+     "nct_id": "NCT04590963",
+     "title": "Assessment of Efficacy and Safety of Monalizumab Plus Cetuximab Compared to Placebo Plus Cetuximab in Recurrent or Metastatic Head and Neck Cancer",
+     "area": "Oncology",
+     "sponsor": "AstraZeneca",
+     "sponsor_is_industry": true,
+     "collaborators": [
+      "Innate Pharma"
+     ],
+     "is_platform": false,
+     "status": "ACTIVE_NOT_RECRUITING",
+     "start_date": "2020-10-02",
+     "primary_completion": "2022-05-11",
+     "pc_type": "ACTUAL",
+     "has_results": true,
+     "results_posted": "2023-11-18",
+     "completion": "2027-03-24",
+     "last_update": "2026-12-18",
+     "conditions": [
+      "Squamous Cell Carcinoma of the Head and Neck"
+     ],
+     "enrollment": 370,
+     "interventions": [
+      "Monalizumab",
+      "Cetuximab",
+      "Placebo"
+     ],
+     "url": "https://clinicaltrials.gov/study/NCT04590963",
+     "role": "partner"
+    }
+   ]
+  },
+  {
    "ticker": "SCNLF",
    "name": "Scancell Holdings plc",
    "cik": 2141116,
    "sponsor_names": [
     "Scancell Ltd"
    ],
-   "market_cap": 145164246.02604425,
+   "market_cap": 146520914.04000002,
    "cap_bucket": "Micro",
-   "price": 1.0700000524520874,
+   "price": 1.08,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "none",
@@ -626,16 +626,16 @@
    "sponsor_names": [
     "Turn Therapeutics"
    ],
-   "market_cap": 162646790.52815247,
+   "market_cap": 154392161.03128052,
    "cap_bucket": "Micro",
-   "price": 5.320000171661377,
+   "price": 5.050000190734863,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "none",
    "rating_mean": null,
    "analyst_count": 3,
    "target_price": 25.66667,
-   "upside_pct": 382.5,
+   "upside_pct": 408.3,
    "rating_spread": [
     0,
     3,
@@ -686,16 +686,16 @@
    "sponsor_names": [
     "Cartesian Therapeutics"
    ],
-   "market_cap": 166980423.75520563,
+   "market_cap": 172356674.51799488,
    "cap_bucket": "Micro",
-   "price": 5.28000020980835,
+   "price": 5.449999809265137,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "strong_buy",
    "rating_mean": 1.14286,
    "analyst_count": 6,
    "target_price": 33.66667,
-   "upside_pct": 537.6,
+   "upside_pct": 517.7,
    "rating_spread": [
     1,
     6,
@@ -744,16 +744,16 @@
    "sponsor_names": [
     "Protara Therapeutics"
    ],
-   "market_cap": 180688557.5812149,
+   "market_cap": 178031375.39530373,
    "cap_bucket": "Micro",
-   "price": 2.0399999618530273,
+   "price": 2.009999990463257,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "strong_buy",
    "rating_mean": 1.25,
    "analyst_count": 6,
    "target_price": 25.33333,
-   "upside_pct": 1141.8,
+   "upside_pct": 1160.4,
    "rating_spread": [
     2,
     6,
@@ -798,22 +798,88 @@
    ]
   },
   {
+   "ticker": "IMRX",
+   "name": "Immuneering Corp",
+   "cik": 1790340,
+   "sponsor_names": [
+    "Immuneering Corporation"
+   ],
+   "market_cap": 189108417.5410366,
+   "cap_bucket": "Micro",
+   "price": 2.9200000762939453,
+   "currency": "USD",
+   "sector": "Biotechnology",
+   "rating": "none",
+   "rating_mean": null,
+   "analyst_count": 6,
+   "target_price": 17.0,
+   "upside_pct": 482.2,
+   "rating_spread": [
+    2,
+    5,
+    0,
+    0,
+    0
+   ],
+   "areas": [
+    "Oncology"
+   ],
+   "trial_count": 1,
+   "trials": [
+    {
+     "nct_id": "NCT07562152",
+     "title": "Atebimetinib + GnP as a First Line Treatment in Patients With Metastatic Pancreatic Adenocarcinoma",
+     "area": "Oncology",
+     "sponsor": "Immuneering Corporation",
+     "sponsor_is_industry": true,
+     "collaborators": [],
+     "is_platform": false,
+     "status": "RECRUITING",
+     "start_date": "2026-06-05",
+     "primary_completion": "2028-06",
+     "pc_type": "ESTIMATED",
+     "has_results": false,
+     "results_posted": null,
+     "completion": "2029-02",
+     "last_update": "2026-12-17",
+     "conditions": [
+      "Pancreatic Cancer",
+      "Pancreatic Cancer Metastatic",
+      "PDAC",
+      "PDAC - Pancreatic Ductal Adenocarcinoma",
+      "Pancreatic Ductal Adenocarcinoma",
+      "Pancreatic Adenocarcinoma Metastatic",
+      "Pancreatic Ductal Adenocarcinoma (PDAC)",
+      "Pancreatic Adenocarcinoma"
+     ],
+     "enrollment": 570,
+     "interventions": [
+      "Atebimetinib",
+      "GnP",
+      "mGnP"
+     ],
+     "url": "https://clinicaltrials.gov/study/NCT07562152",
+     "role": "lead"
+    }
+   ]
+  },
+  {
    "ticker": "CADL",
    "name": "Candel Therapeutics, Inc.",
    "cik": 1841387,
    "sponsor_names": [
     "Candel Therapeutics, Inc."
    ],
-   "market_cap": 189839173.52495003,
+   "market_cap": 191800310.72816873,
    "cap_bucket": "Micro",
-   "price": 2.4200000762939453,
+   "price": 2.444999933242798,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "none",
    "rating_mean": null,
    "analyst_count": 9,
    "target_price": 9.33333,
-   "upside_pct": 285.7,
+   "upside_pct": 281.7,
    "rating_spread": [
     0,
     7,
@@ -885,88 +951,22 @@
    ]
   },
   {
-   "ticker": "IMRX",
-   "name": "Immuneering Corp",
-   "cik": 1790340,
-   "sponsor_names": [
-    "Immuneering Corporation"
-   ],
-   "market_cap": 199470512.4589634,
-   "cap_bucket": "Micro",
-   "price": 3.0799999237060547,
-   "currency": "USD",
-   "sector": "Biotechnology",
-   "rating": "none",
-   "rating_mean": null,
-   "analyst_count": 6,
-   "target_price": 17.0,
-   "upside_pct": 451.9,
-   "rating_spread": [
-    2,
-    5,
-    0,
-    0,
-    0
-   ],
-   "areas": [
-    "Oncology"
-   ],
-   "trial_count": 1,
-   "trials": [
-    {
-     "nct_id": "NCT07562152",
-     "title": "Atebimetinib + GnP as a First Line Treatment in Patients With Metastatic Pancreatic Adenocarcinoma",
-     "area": "Oncology",
-     "sponsor": "Immuneering Corporation",
-     "sponsor_is_industry": true,
-     "collaborators": [],
-     "is_platform": false,
-     "status": "RECRUITING",
-     "start_date": "2026-06-05",
-     "primary_completion": "2028-06",
-     "pc_type": "ESTIMATED",
-     "has_results": false,
-     "results_posted": null,
-     "completion": "2029-02",
-     "last_update": "2026-12-17",
-     "conditions": [
-      "Pancreatic Cancer",
-      "Pancreatic Cancer Metastatic",
-      "PDAC",
-      "PDAC - Pancreatic Ductal Adenocarcinoma",
-      "Pancreatic Ductal Adenocarcinoma",
-      "Pancreatic Adenocarcinoma Metastatic",
-      "Pancreatic Ductal Adenocarcinoma (PDAC)",
-      "Pancreatic Adenocarcinoma"
-     ],
-     "enrollment": 570,
-     "interventions": [
-      "Atebimetinib",
-      "GnP",
-      "mGnP"
-     ],
-     "url": "https://clinicaltrials.gov/study/NCT07562152",
-     "role": "lead"
-    }
-   ]
-  },
-  {
    "ticker": "GLSI",
    "name": "Greenwich LifeSciences, Inc.",
    "cik": 1799788,
    "sponsor_names": [
     "Greenwich LifeSciences, Inc."
    ],
-   "market_cap": 226484753.9194336,
+   "market_cap": 225310498.399292,
    "cap_bucket": "Micro",
-   "price": 15.430000305175781,
+   "price": 15.350000381469727,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "none",
    "rating_mean": null,
    "analyst_count": 2,
    "target_price": 57.5,
-   "upside_pct": 272.7,
+   "upside_pct": 274.6,
    "rating_spread": [
     0,
     2,
@@ -1015,16 +1015,16 @@
    "sponsor_names": [
     "Agenus Inc."
    ],
-   "market_cap": 257905098.3699131,
+   "market_cap": 257678882.2170782,
    "cap_bucket": "Micro",
-   "price": 5.699999809265137,
+   "price": 5.695000171661377,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "none",
    "rating_mean": null,
    "analyst_count": 3,
    "target_price": 27.0,
-   "upside_pct": 373.7,
+   "upside_pct": 374.1,
    "rating_spread": [
     0,
     3,
@@ -1106,16 +1106,16 @@
    "sponsor_names": [
     "Eikon Therapeutics"
    ],
-   "market_cap": 300732837.5851774,
-   "cap_bucket": "Small",
-   "price": 5.550000190734863,
+   "market_cap": 285018872.1022129,
+   "cap_bucket": "Micro",
+   "price": 5.260000228881836,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "buy",
    "rating_mean": 1.75,
    "analyst_count": 7,
    "target_price": 24.28571,
-   "upside_pct": 337.6,
+   "upside_pct": 361.7,
    "rating_spread": [
     2,
     5,
@@ -1230,16 +1230,16 @@
    "sponsor_names": [
     "Kyverna Therapeutics"
    ],
-   "market_cap": 336340891.2527704,
+   "market_cap": 330334787.2206831,
    "cap_bucket": "Small",
-   "price": 5.320000171661377,
+   "price": 5.224999904632568,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "strong_buy",
    "rating_mean": 1.33333,
    "analyst_count": 5,
    "target_price": 32.0,
-   "upside_pct": 501.5,
+   "upside_pct": 512.4,
    "rating_spread": [
     2,
     4,
@@ -1290,16 +1290,16 @@
    "sponsor_names": [
     "Relmada Therapeutics, Inc."
    ],
-   "market_cap": 361695539.1327348,
+   "market_cap": 359028157.80752134,
    "cap_bucket": "Small",
-   "price": 3.390000104904175,
+   "price": 3.365000009536743,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "strong_buy",
    "rating_mean": 1.25,
    "analyst_count": 4,
    "target_price": 10.75,
-   "upside_pct": 217.1,
+   "upside_pct": 219.5,
    "rating_spread": [
     1,
     3,
@@ -1351,16 +1351,16 @@
    "sponsor_names": [
     "Angiodynamics, Inc."
    ],
-   "market_cap": 475635847.1467495,
+   "market_cap": 470799554.91600037,
    "cap_bucket": "Small",
-   "price": 11.3100004196167,
+   "price": 11.194999694824219,
    "currency": "USD",
    "sector": "Medical Instruments & Supplies",
    "rating": "none",
    "rating_mean": null,
    "analyst_count": 5,
    "target_price": 19.0,
-   "upside_pct": 68.0,
+   "upside_pct": 69.7,
    "rating_spread": [
     0,
     5,
@@ -1470,16 +1470,16 @@
    "sponsor_names": [
     "Lyell Immunopharma, Inc."
    ],
-   "market_cap": 485038070.03697395,
+   "market_cap": 493041998.78697395,
    "cap_bucket": "Small",
-   "price": 15.149999618530273,
+   "price": 15.399999618530273,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "buy",
    "rating_mean": 1.55556,
    "analyst_count": 9,
    "target_price": 38.33333,
-   "upside_pct": 153.0,
+   "upside_pct": 148.9,
    "rating_spread": [
     2,
     6,
@@ -1537,16 +1537,16 @@
    "sponsor_names": [
     "Oculis"
    ],
-   "market_cap": 521982322.76636505,
+   "market_cap": 500310435.99590874,
    "cap_bucket": "Small",
-   "price": 8.430000305175781,
+   "price": 8.079999923706055,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "strong_buy",
    "rating_mean": 1.3,
    "analyst_count": 10,
-   "target_price": 35.36131,
-   "upside_pct": 319.5,
+   "target_price": 35.234226,
+   "upside_pct": 336.1,
    "rating_spread": [
     3,
     7,
@@ -1596,16 +1596,16 @@
    "sponsor_names": [
     "ArriVent BioPharma, Inc."
    ],
-   "market_cap": 534816593.05231476,
+   "market_cap": 533264914.6438656,
    "cap_bucket": "Small",
-   "price": 10.34000015258789,
+   "price": 10.3100004196167,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "none",
    "rating_mean": null,
    "analyst_count": 9,
    "target_price": 25.88889,
-   "upside_pct": 150.4,
+   "upside_pct": 151.1,
    "rating_spread": [
     0,
     10,
@@ -1691,16 +1691,16 @@
    "sponsor_names": [
     "Myriad Genetic Laboratories, Inc."
    ],
-   "market_cap": 535245846.3617172,
+   "market_cap": 549154562.9521465,
    "cap_bucket": "Small",
-   "price": 5.579999923706055,
+   "price": 5.724999904632568,
    "currency": "USD",
    "sector": "Diagnostics & Research",
    "rating": "hold",
    "rating_mean": 3.11111,
    "analyst_count": 8,
    "target_price": 6.0125,
-   "upside_pct": 7.8,
+   "upside_pct": 5.0,
    "rating_spread": [
     0,
     1,
@@ -1888,16 +1888,16 @@
    "sponsor_names": [
     "Bicara Therapeutics"
    ],
-   "market_cap": 604787341.8777647,
+   "market_cap": 592505745.887353,
    "cap_bucket": "Small",
-   "price": 9.109999656677246,
+   "price": 8.925000190734863,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "buy",
    "rating_mean": 1.53846,
    "analyst_count": 11,
    "target_price": 31.27273,
-   "upside_pct": 243.3,
+   "upside_pct": 250.4,
    "rating_spread": [
     3,
     9,
@@ -1942,84 +1942,22 @@
    ]
   },
   {
-   "ticker": "KURA",
-   "name": "Kura Oncology, Inc.",
-   "cik": 1422143,
-   "sponsor_names": [
-    "Kura Oncology, Inc."
-   ],
-   "market_cap": 631076217.1945438,
-   "cap_bucket": "Small",
-   "price": 6.789999961853027,
-   "currency": "USD",
-   "sector": "Biotechnology",
-   "rating": "strong_buy",
-   "rating_mean": 1.2,
-   "analyst_count": 13,
-   "target_price": 30.84615,
-   "upside_pct": 354.3,
-   "rating_spread": [
-    3,
-    12,
-    0,
-    0,
-    0
-   ],
-   "areas": [
-    "Oncology"
-   ],
-   "trial_count": 1,
-   "trials": [
-    {
-     "nct_id": "NCT07007312",
-     "title": "Studies to Assess Ziftomenib in Combination With Ven+Aza or 7+3 in Patients With Untreated NPM1-m or KMT2A-r AML",
-     "area": "Oncology",
-     "sponsor": "Kura Oncology, Inc.",
-     "sponsor_is_industry": true,
-     "collaborators": [],
-     "is_platform": true,
-     "status": "RECRUITING",
-     "start_date": "2025-09-26",
-     "primary_completion": "2031-11",
-     "pc_type": "ESTIMATED",
-     "has_results": false,
-     "results_posted": null,
-     "completion": "2031-11",
-     "last_update": "2026-12-14",
-     "conditions": [
-      "Acute Myeloid Leukemia (AML)"
-     ],
-     "enrollment": 1300,
-     "interventions": [
-      "Ziftomenib",
-      "Placebo",
-      "Venetoclax",
-      "Azacitidine (AZA)",
-      "Daunorubicin",
-      "Cytarabine (Ara-C)"
-     ],
-     "url": "https://clinicaltrials.gov/study/NCT07007312",
-     "role": "lead"
-    }
-   ]
-  },
-  {
    "ticker": "OLMA",
    "name": "Olema Oncology, Inc.",
    "cik": 1750284,
    "sponsor_names": [
     "Olema Oncology, Inc."
    ],
-   "market_cap": 632517200.4794745,
+   "market_cap": 625508706.123302,
    "cap_bucket": "Small",
-   "price": 7.21999979019165,
+   "price": 7.139999866485596,
    "currency": "USD",
    "sector": "Biotechnology",
-   "rating": "strong_buy",
-   "rating_mean": 1.33333,
+   "rating": "none",
+   "rating_mean": null,
    "analyst_count": 10,
    "target_price": 35.5,
-   "upside_pct": 391.7,
+   "upside_pct": 397.2,
    "rating_spread": [
     2,
     9,
@@ -2105,25 +2043,87 @@
    ]
   },
   {
+   "ticker": "KURA",
+   "name": "Kura Oncology, Inc.",
+   "cik": 1422143,
+   "sponsor_names": [
+    "Kura Oncology, Inc."
+   ],
+   "market_cap": 626893819.8336315,
+   "cap_bucket": "Small",
+   "price": 6.744999885559082,
+   "currency": "USD",
+   "sector": "Biotechnology",
+   "rating": "strong_buy",
+   "rating_mean": 1.2,
+   "analyst_count": 13,
+   "target_price": 30.84615,
+   "upside_pct": 357.3,
+   "rating_spread": [
+    3,
+    12,
+    0,
+    0,
+    0
+   ],
+   "areas": [
+    "Oncology"
+   ],
+   "trial_count": 1,
+   "trials": [
+    {
+     "nct_id": "NCT07007312",
+     "title": "Studies to Assess Ziftomenib in Combination With Ven+Aza or 7+3 in Patients With Untreated NPM1-m or KMT2A-r AML",
+     "area": "Oncology",
+     "sponsor": "Kura Oncology, Inc.",
+     "sponsor_is_industry": true,
+     "collaborators": [],
+     "is_platform": true,
+     "status": "RECRUITING",
+     "start_date": "2025-09-26",
+     "primary_completion": "2031-11",
+     "pc_type": "ESTIMATED",
+     "has_results": false,
+     "results_posted": null,
+     "completion": "2031-11",
+     "last_update": "2026-12-14",
+     "conditions": [
+      "Acute Myeloid Leukemia (AML)"
+     ],
+     "enrollment": 1300,
+     "interventions": [
+      "Ziftomenib",
+      "Placebo",
+      "Venetoclax",
+      "Azacitidine (AZA)",
+      "Daunorubicin",
+      "Cytarabine (Ara-C)"
+     ],
+     "url": "https://clinicaltrials.gov/study/NCT07007312",
+     "role": "lead"
+    }
+   ]
+  },
+  {
    "ticker": "GERN",
    "name": "GERON CORP",
    "cik": 886744,
    "sponsor_names": [
     "Geron Corporation"
    ],
-   "market_cap": 635928181.0366279,
+   "market_cap": 629936763.8258075,
    "cap_bucket": "Small",
-   "price": 0.9871000051498413,
+   "price": 0.9778000116348267,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "strong_buy",
-   "rating_mean": 1.2,
-   "analyst_count": 5,
-   "target_price": 3.4,
-   "upside_pct": 244.4,
+   "rating_mean": 1.16667,
+   "analyst_count": 6,
+   "target_price": 3.04167,
+   "upside_pct": 211.1,
    "rating_spread": [
     1,
-    4,
+    5,
     0,
     0,
     0
@@ -2169,16 +2169,16 @@
    "sponsor_names": [
     "Delcath Systems Inc."
    ],
-   "market_cap": 681846146.0705948,
+   "market_cap": 668626643.0729294,
    "cap_bucket": "Small",
-   "price": 19.600000381469727,
+   "price": 19.219999313354492,
    "currency": "USD",
    "sector": "Medical Devices",
    "rating": "none",
    "rating_mean": null,
    "analyst_count": 5,
    "target_price": 28.6,
-   "upside_pct": 45.9,
+   "upside_pct": 48.8,
    "rating_spread": [
     1,
     4,
@@ -2249,22 +2249,115 @@
    ]
   },
   {
+   "ticker": "SNDX",
+   "name": "Syndax Pharmaceuticals Inc",
+   "cik": 1395937,
+   "sponsor_names": [
+    "Syndax Pharmaceuticals"
+   ],
+   "market_cap": 692767445.3743744,
+   "cap_bucket": "Small",
+   "price": 7.695000171661377,
+   "currency": "USD",
+   "sector": "Biotechnology",
+   "rating": "strong_buy",
+   "rating_mean": 1.4,
+   "analyst_count": 9,
+   "target_price": 31.44444,
+   "upside_pct": 308.6,
+   "rating_spread": [
+    2,
+    7,
+    1,
+    0,
+    0
+   ],
+   "areas": [
+    "Oncology"
+   ],
+   "trial_count": 2,
+   "trials": [
+    {
+     "nct_id": "NCT07211958",
+     "title": "Study of Revumenib in Combination With Intensive Chemotherapy in Newly Diagnosed Acute Myeloid Leukemia (AML) With a NPM1 Mutation",
+     "area": "Oncology",
+     "sponsor": "Syndax Pharmaceuticals",
+     "sponsor_is_industry": true,
+     "collaborators": [],
+     "is_platform": false,
+     "status": "RECRUITING",
+     "start_date": "2025-11-25",
+     "primary_completion": "2029-06",
+     "pc_type": "ESTIMATED",
+     "has_results": false,
+     "results_posted": null,
+     "completion": "2031-01",
+     "last_update": "2026-12-28",
+     "conditions": [
+      "Acute Myeloid Leukemias"
+     ],
+     "enrollment": 468,
+     "interventions": [
+      "Revumenib",
+      "Placebo",
+      "Intensive Chemotherapy Regimen"
+     ],
+     "url": "https://clinicaltrials.gov/study/NCT07211958",
+     "role": "lead"
+    },
+    {
+     "nct_id": "NCT03013998",
+     "title": "Study of Biomarker-Based Treatment of Acute Myeloid Leukemia",
+     "area": "Oncology",
+     "sponsor": "Beat AML, LLC",
+     "sponsor_is_industry": false,
+     "collaborators": [
+      "Syndax Pharmaceuticals",
+      "AVEO Pharmaceuticals, Inc."
+     ],
+     "is_platform": true,
+     "status": "RECRUITING",
+     "start_date": "2016-11",
+     "primary_completion": "2032-12",
+     "pc_type": "ESTIMATED",
+     "has_results": false,
+     "results_posted": null,
+     "completion": "2032-12",
+     "last_update": "2026-09-03",
+     "conditions": [
+      "Previously Untreated Relapsed Refractory Acute Myeloid Leukemia"
+     ],
+     "enrollment": 3000,
+     "interventions": [
+      "Samalizumab (BAML-16-001-S1)",
+      "BI 836858 (BAML-16-001-S2)",
+      "Laboratory Biomarker Analysis",
+      "Daunorubicin (BAML-16-001-S1)",
+      "Cytarabine (BAML-16-001-S1)",
+      "Azacitidine (BAML-16-001-S2)"
+     ],
+     "url": "https://clinicaltrials.gov/study/NCT03013998",
+     "role": "partner"
+    }
+   ]
+  },
+  {
    "ticker": "AURA",
    "name": "Aura Biosciences, Inc.",
    "cik": 1501796,
    "sponsor_names": [
     "Aura Biosciences"
    ],
-   "market_cap": 685849666.0604782,
+   "market_cap": 699379287.6043425,
    "cap_bucket": "Small",
-   "price": 6.590000152587891,
+   "price": 6.71999979019165,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "none",
    "rating_mean": null,
    "analyst_count": 5,
    "target_price": 17.6,
-   "upside_pct": 167.1,
+   "upside_pct": 161.9,
    "rating_spread": [
     1,
     5,
@@ -2347,115 +2440,22 @@
    ]
   },
   {
-   "ticker": "SNDX",
-   "name": "Syndax Pharmaceuticals Inc",
-   "cik": 1395937,
-   "sponsor_names": [
-    "Syndax Pharmaceuticals"
-   ],
-   "market_cap": 704020977.3743744,
-   "cap_bucket": "Small",
-   "price": 7.820000171661377,
-   "currency": "USD",
-   "sector": "Biotechnology",
-   "rating": "strong_buy",
-   "rating_mean": 1.4,
-   "analyst_count": 9,
-   "target_price": 31.44444,
-   "upside_pct": 302.1,
-   "rating_spread": [
-    2,
-    7,
-    1,
-    0,
-    0
-   ],
-   "areas": [
-    "Oncology"
-   ],
-   "trial_count": 2,
-   "trials": [
-    {
-     "nct_id": "NCT07211958",
-     "title": "Study of Revumenib in Combination With Intensive Chemotherapy in Newly Diagnosed Acute Myeloid Leukemia (AML) With a NPM1 Mutation",
-     "area": "Oncology",
-     "sponsor": "Syndax Pharmaceuticals",
-     "sponsor_is_industry": true,
-     "collaborators": [],
-     "is_platform": false,
-     "status": "RECRUITING",
-     "start_date": "2025-11-25",
-     "primary_completion": "2029-06",
-     "pc_type": "ESTIMATED",
-     "has_results": false,
-     "results_posted": null,
-     "completion": "2031-01",
-     "last_update": "2026-12-28",
-     "conditions": [
-      "Acute Myeloid Leukemias"
-     ],
-     "enrollment": 468,
-     "interventions": [
-      "Revumenib",
-      "Placebo",
-      "Intensive Chemotherapy Regimen"
-     ],
-     "url": "https://clinicaltrials.gov/study/NCT07211958",
-     "role": "lead"
-    },
-    {
-     "nct_id": "NCT03013998",
-     "title": "Study of Biomarker-Based Treatment of Acute Myeloid Leukemia",
-     "area": "Oncology",
-     "sponsor": "Beat AML, LLC",
-     "sponsor_is_industry": false,
-     "collaborators": [
-      "Syndax Pharmaceuticals",
-      "AVEO Pharmaceuticals, Inc."
-     ],
-     "is_platform": true,
-     "status": "RECRUITING",
-     "start_date": "2016-11",
-     "primary_completion": "2032-12",
-     "pc_type": "ESTIMATED",
-     "has_results": false,
-     "results_posted": null,
-     "completion": "2032-12",
-     "last_update": "2026-09-03",
-     "conditions": [
-      "Previously Untreated Relapsed Refractory Acute Myeloid Leukemia"
-     ],
-     "enrollment": 3000,
-     "interventions": [
-      "Samalizumab (BAML-16-001-S1)",
-      "BI 836858 (BAML-16-001-S2)",
-      "Laboratory Biomarker Analysis",
-      "Daunorubicin (BAML-16-001-S1)",
-      "Cytarabine (BAML-16-001-S1)",
-      "Azacitidine (BAML-16-001-S2)"
-     ],
-     "url": "https://clinicaltrials.gov/study/NCT03013998",
-     "role": "partner"
-    }
-   ]
-  },
-  {
    "ticker": "CRVS",
    "name": "Corvus Pharmaceuticals, Inc.",
    "cik": 1626971,
    "sponsor_names": [
     "Corvus Pharmaceuticals, Inc."
    ],
-   "market_cap": 851966604.7781639,
+   "market_cap": 857027747.2887344,
    "cap_bucket": "Small",
-   "price": 10.100000381469727,
+   "price": 10.15999984741211,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "strong_buy",
    "rating_mean": 1.14286,
    "analyst_count": 6,
    "target_price": 31.5,
-   "upside_pct": 211.9,
+   "upside_pct": 210.0,
    "rating_spread": [
     1,
     6,
@@ -2511,16 +2511,16 @@
    "sponsor_names": [
     "ORIC Pharmaceuticals"
    ],
-   "market_cap": 903165534.3185663,
+   "market_cap": 894851014.4879179,
    "cap_bucket": "Small",
-   "price": 8.6899995803833,
+   "price": 8.609999656677246,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "none",
    "rating_mean": null,
    "analyst_count": 14,
    "target_price": 21.14286,
-   "upside_pct": 143.3,
+   "upside_pct": 145.6,
    "rating_spread": [
     2,
     13,
@@ -2605,16 +2605,16 @@
    "sponsor_names": [
     "Nektar Therapeutics"
    ],
-   "market_cap": 942614490.5462685,
+   "market_cap": 929612939.7203732,
    "cap_bucket": "Small",
-   "price": 27.549999237060547,
+   "price": 27.170000076293945,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "buy",
    "rating_mean": 1.5625,
    "analyst_count": 13,
    "target_price": 129.53847,
-   "upside_pct": 370.2,
+   "upside_pct": 376.8,
    "rating_spread": [
     1,
     11,
@@ -2717,16 +2717,16 @@
    "sponsor_names": [
     "Verastem, Inc."
    ],
-   "market_cap": 1005598138.3235416,
+   "market_cap": 979135024.6764584,
    "cap_bucket": "Small",
-   "price": 7.980000019073486,
+   "price": 7.769999980926514,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "strong_buy",
    "rating_mean": 1.125,
    "analyst_count": 7,
    "target_price": 16.28571,
-   "upside_pct": 104.1,
+   "upside_pct": 109.6,
    "rating_spread": [
     1,
     7,
@@ -2754,7 +2754,7 @@
      "has_results": false,
      "results_posted": null,
      "completion": "2030-06",
-     "last_update": "2026-12-18",
+     "last_update": "2026-12-29",
      "conditions": [
       "Pancreatic Ductal Adenocarcinoma (PDAC)"
      ],
@@ -2809,16 +2809,16 @@
    "sponsor_names": [
     "Inhibrx Biosciences, Inc"
    ],
-   "market_cap": 1074745610.9411926,
+   "market_cap": 1067065741.0,
    "cap_bucket": "Small",
-   "price": 72.7699966430664,
+   "price": 72.25,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "none",
    "rating_mean": null,
    "analyst_count": 3,
    "target_price": 258.33334,
-   "upside_pct": 255.0,
+   "upside_pct": 257.6,
    "rating_spread": [
     0,
     3,
@@ -2868,16 +2868,16 @@
    "sponsor_names": [
     "MoonLake Immunotherapeutics AG"
    ],
-   "market_cap": 1211919174.9206257,
+   "market_cap": 1212344718.0853128,
    "cap_bucket": "Small",
-   "price": 14.239999771118164,
+   "price": 14.244999885559082,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "buy",
    "rating_mean": 1.75,
    "analyst_count": 14,
    "target_price": 31.28571,
-   "upside_pct": 119.7,
+   "upside_pct": 119.6,
    "rating_spread": [
     2,
     11,
@@ -2927,16 +2927,16 @@
    "sponsor_names": [
     "Vor Biopharma"
    ],
-   "market_cap": 1221768829.594593,
+   "market_cap": 1226571428.8986626,
    "cap_bucket": "Small",
-   "price": 19.079999923706055,
+   "price": 19.155000686645508,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "strong_buy",
    "rating_mean": 1.36364,
    "analyst_count": 9,
    "target_price": 39.64333,
-   "upside_pct": 107.8,
+   "upside_pct": 107.0,
    "rating_spread": [
     2,
     8,
@@ -2985,16 +2985,16 @@
    "sponsor_names": [
     "Intellia Therapeutics"
    ],
-   "market_cap": 1302526953.8802338,
+   "market_cap": 1337041133.6122131,
    "cap_bucket": "Small",
-   "price": 9.279999732971191,
+   "price": 9.525899887084961,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "buy",
    "rating_mean": 2.42105,
    "analyst_count": 17,
    "target_price": 20.94118,
-   "upside_pct": 125.7,
+   "upside_pct": 119.8,
    "rating_spread": [
     1,
     8,
@@ -3043,16 +3043,16 @@
    "sponsor_names": [
     "UroGen Pharma Ltd."
    ],
-   "market_cap": 1425820199.6417923,
+   "market_cap": 1416010691.1725712,
    "cap_bucket": "Small",
-   "price": 29.06999969482422,
+   "price": 28.8700008392334,
    "currency": "USD",
    "sector": "Biotechnology",
-   "rating": "strong_buy",
-   "rating_mean": 1.125,
+   "rating": "none",
+   "rating_mean": null,
    "analyst_count": 8,
    "target_price": 62.125,
-   "upside_pct": 113.7,
+   "upside_pct": 115.2,
    "rating_spread": [
     1,
     7,
@@ -3158,16 +3158,16 @@
    "sponsor_names": [
     "Immunocore Ltd"
    ],
-   "market_cap": 1508062567.4519043,
+   "market_cap": 1515297928.5480957,
    "cap_bucket": "Small",
-   "price": 29.18000030517578,
+   "price": 29.31999969482422,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "buy",
    "rating_mean": 1.83333,
    "analyst_count": 10,
    "target_price": 59.3,
-   "upside_pct": 103.2,
+   "upside_pct": 102.3,
    "rating_spread": [
     2,
     6,
@@ -3330,16 +3330,16 @@
    "sponsor_names": [
     "NovoCure GmbH"
    ],
-   "market_cap": 1536275741.399909,
+   "market_cap": 1516400019.4499292,
    "cap_bucket": "Small",
-   "price": 13.140000343322754,
+   "price": 12.970000267028809,
    "currency": "USD",
    "sector": "Medical Devices",
    "rating": "buy",
    "rating_mean": 2.0,
    "analyst_count": 7,
    "target_price": 25.14286,
-   "upside_pct": 91.3,
+   "upside_pct": 93.9,
    "rating_spread": [
     1,
     3,
@@ -3414,22 +3414,83 @@
    ]
   },
   {
+   "ticker": "WGS",
+   "name": "GeneDx Holdings Corp.",
+   "cik": 1818331,
+   "sponsor_names": [
+    "GeneDx"
+   ],
+   "market_cap": 1542684251.2975159,
+   "cap_bucket": "Small",
+   "price": 51.470001220703125,
+   "currency": "USD",
+   "sector": "Diagnostics & Research",
+   "rating": "none",
+   "rating_mean": null,
+   "analyst_count": 7,
+   "target_price": 79.14286,
+   "upside_pct": 53.8,
+   "rating_spread": [
+    1,
+    6,
+    0,
+    0,
+    0
+   ],
+   "areas": [
+    "Oncology"
+   ],
+   "trial_count": 1,
+   "trials": [
+    {
+     "nct_id": "NCT06472245",
+     "title": "Trial of Therapeutic Cancer Vaccine OSE2101 in Patients With Non-Small Cell Lung Cancer and Secondary Resistance to Immune Checkpoint Inhibitor",
+     "area": "Oncology",
+     "sponsor": "OSE Immunotherapeutics",
+     "sponsor_is_industry": true,
+     "collaborators": [
+      "GeneDx"
+     ],
+     "is_platform": false,
+     "status": "RECRUITING",
+     "start_date": "2024-12-03",
+     "primary_completion": "2028-05-01",
+     "pc_type": "ESTIMATED",
+     "has_results": false,
+     "results_posted": null,
+     "completion": "2028-12-15",
+     "last_update": "2026-11-12",
+     "conditions": [
+      "Patients With Non-Small Cell Lung Cancer"
+     ],
+     "enrollment": 363,
+     "interventions": [
+      "OSE2101",
+      "Docetaxel",
+      "NGS HLAA2 assay"
+     ],
+     "url": "https://clinicaltrials.gov/study/NCT06472245",
+     "role": "partner"
+    }
+   ]
+  },
+  {
    "ticker": "GENB",
    "name": "Generate Biomedicines, Inc.",
    "cik": 2100782,
    "sponsor_names": [
     "Generate Biomedicines"
    ],
-   "market_cap": 1549159992.0,
+   "market_cap": 1575302111.186823,
    "cap_bucket": "Small",
-   "price": 12.0,
+   "price": 12.202500343322754,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "none",
    "rating_mean": null,
    "analyst_count": 5,
    "target_price": 26.8,
-   "upside_pct": 123.3,
+   "upside_pct": 119.6,
    "rating_spread": [
     1,
     4,
@@ -3505,16 +3566,16 @@
    "sponsor_names": [
     "ADARx Pharmaceuticals, Inc."
    ],
-   "market_cap": 1568939484.88476,
+   "market_cap": 1578946911.9915333,
    "cap_bucket": "Small",
-   "price": 14.109999656677246,
+   "price": 14.199999809265137,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "strong_buy",
    "rating_mean": 1.4,
    "analyst_count": 4,
    "target_price": 34.25,
-   "upside_pct": 142.7,
+   "upside_pct": 141.2,
    "rating_spread": [
     2,
     3,
@@ -3590,142 +3651,22 @@
    ]
   },
   {
-   "ticker": "WGS",
-   "name": "GeneDx Holdings Corp.",
-   "cik": 1818331,
-   "sponsor_names": [
-    "GeneDx"
-   ],
-   "market_cap": 1571757491.7590446,
-   "cap_bucket": "Small",
-   "price": 52.439998626708984,
-   "currency": "USD",
-   "sector": "Diagnostics & Research",
-   "rating": "none",
-   "rating_mean": null,
-   "analyst_count": 7,
-   "target_price": 79.14286,
-   "upside_pct": 50.9,
-   "rating_spread": [
-    1,
-    6,
-    0,
-    0,
-    0
-   ],
-   "areas": [
-    "Oncology"
-   ],
-   "trial_count": 1,
-   "trials": [
-    {
-     "nct_id": "NCT06472245",
-     "title": "Trial of Therapeutic Cancer Vaccine OSE2101 in Patients With Non-Small Cell Lung Cancer and Secondary Resistance to Immune Checkpoint Inhibitor",
-     "area": "Oncology",
-     "sponsor": "OSE Immunotherapeutics",
-     "sponsor_is_industry": true,
-     "collaborators": [
-      "GeneDx"
-     ],
-     "is_platform": false,
-     "status": "RECRUITING",
-     "start_date": "2024-12-03",
-     "primary_completion": "2028-05-01",
-     "pc_type": "ESTIMATED",
-     "has_results": false,
-     "results_posted": null,
-     "completion": "2028-12-15",
-     "last_update": "2026-11-12",
-     "conditions": [
-      "Patients With Non-Small Cell Lung Cancer"
-     ],
-     "enrollment": 363,
-     "interventions": [
-      "OSE2101",
-      "Docetaxel",
-      "NGS HLAA2 assay"
-     ],
-     "url": "https://clinicaltrials.gov/study/NCT06472245",
-     "role": "partner"
-    }
-   ]
-  },
-  {
-   "ticker": "PGEN",
-   "name": "PRECIGEN, INC.",
-   "cik": 1356090,
-   "sponsor_names": [
-    "Precigen, Inc"
-   ],
-   "market_cap": 1642158881.0448074,
-   "cap_bucket": "Small",
-   "price": 4.579999923706055,
-   "currency": "USD",
-   "sector": "Biotechnology",
-   "rating": "none",
-   "rating_mean": null,
-   "analyst_count": 3,
-   "target_price": 13.66667,
-   "upside_pct": 198.4,
-   "rating_spread": [
-    1,
-    2,
-    1,
-    0,
-    0
-   ],
-   "areas": [
-    "Oncology"
-   ],
-   "trial_count": 1,
-   "trials": [
-    {
-     "nct_id": "NCT07901738",
-     "title": "Zopapogene Imadenovec for the Treatment of Recurrent Respiratory Papillomatosis in Children",
-     "area": "Oncology",
-     "sponsor": "Precigen, Inc",
-     "sponsor_is_industry": true,
-     "collaborators": [],
-     "is_platform": false,
-     "status": "NOT_YET_RECRUITING",
-     "start_date": "2026-12-31",
-     "primary_completion": "2029-01",
-     "pc_type": "ESTIMATED",
-     "has_results": false,
-     "results_posted": null,
-     "completion": "2033-01",
-     "last_update": "2026-10-28",
-     "conditions": [
-      "Recurrent Respiratory Papillomatosis (RRP)",
-      "Juvenile-onset Recurrent Respiratory Papillomatosis",
-      "Papillomavirus Infections"
-     ],
-     "enrollment": 15,
-     "interventions": [
-      "Zopapogene imadenovec-drba"
-     ],
-     "url": "https://clinicaltrials.gov/study/NCT07901738",
-     "role": "lead"
-    }
-   ]
-  },
-  {
    "ticker": "IMNM",
    "name": "Immunome Inc.",
    "cik": 1472012,
    "sponsor_names": [
     "Immunome, Inc."
    ],
-   "market_cap": 1651840445.545248,
+   "market_cap": 1629406635.9206266,
    "cap_bucket": "Small",
-   "price": 13.989999771118164,
+   "price": 13.800000190734863,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "strong_buy",
    "rating_mean": 1.29412,
    "analyst_count": 15,
    "target_price": 34.53333,
-   "upside_pct": 146.8,
+   "upside_pct": 150.2,
    "rating_spread": [
     3,
     13,
@@ -3769,22 +3710,81 @@
    ]
   },
   {
+   "ticker": "PGEN",
+   "name": "PRECIGEN, INC.",
+   "cik": 1356090,
+   "sponsor_names": [
+    "Precigen, Inc"
+   ],
+   "market_cap": 1654708075.6344223,
+   "cap_bucket": "Small",
+   "price": 4.614999771118164,
+   "currency": "USD",
+   "sector": "Biotechnology",
+   "rating": "none",
+   "rating_mean": null,
+   "analyst_count": 3,
+   "target_price": 13.66667,
+   "upside_pct": 196.1,
+   "rating_spread": [
+    1,
+    2,
+    1,
+    0,
+    0
+   ],
+   "areas": [
+    "Oncology"
+   ],
+   "trial_count": 1,
+   "trials": [
+    {
+     "nct_id": "NCT07901738",
+     "title": "Zopapogene Imadenovec for the Treatment of Recurrent Respiratory Papillomatosis in Children",
+     "area": "Oncology",
+     "sponsor": "Precigen, Inc",
+     "sponsor_is_industry": true,
+     "collaborators": [],
+     "is_platform": false,
+     "status": "NOT_YET_RECRUITING",
+     "start_date": "2026-12-31",
+     "primary_completion": "2029-01",
+     "pc_type": "ESTIMATED",
+     "has_results": false,
+     "results_posted": null,
+     "completion": "2033-01",
+     "last_update": "2026-10-28",
+     "conditions": [
+      "Recurrent Respiratory Papillomatosis (RRP)",
+      "Juvenile-onset Recurrent Respiratory Papillomatosis",
+      "Papillomavirus Infections"
+     ],
+     "enrollment": 15,
+     "interventions": [
+      "Zopapogene imadenovec-drba"
+     ],
+     "url": "https://clinicaltrials.gov/study/NCT07901738",
+     "role": "lead"
+    }
+   ]
+  },
+  {
    "ticker": "NRIX",
    "name": "Nurix Therapeutics, Inc.",
    "cik": 1549595,
    "sponsor_names": [
     "Nurix Therapeutics, Inc."
    ],
-   "market_cap": 1715222058.9622517,
+   "market_cap": 1707574605.322649,
    "cap_bucket": "Small",
-   "price": 15.699999809265137,
+   "price": 15.630000114440918,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "strong_buy",
    "rating_mean": 1.5,
    "analyst_count": 14,
    "target_price": 33.5,
-   "upside_pct": 113.4,
+   "upside_pct": 114.3,
    "rating_spread": [
     5,
     8,
@@ -3837,16 +3837,16 @@
    "sponsor_names": [
     "BioCryst Pharmaceuticals"
    ],
-   "market_cap": 1772791929.0568414,
+   "market_cap": 1749635078.275941,
    "cap_bucket": "Small",
-   "price": 6.889999866485596,
+   "price": 6.800000190734863,
    "currency": "USD",
    "sector": "Drug Manufacturers - Specialty & Generic",
    "rating": "buy",
    "rating_mean": 1.54545,
    "analyst_count": 11,
    "target_price": 20.54545,
-   "upside_pct": 198.2,
+   "upside_pct": 202.1,
    "rating_spread": [
     2,
     7,
@@ -3916,80 +3916,22 @@
    ]
   },
   {
-   "ticker": "AGIO",
-   "name": "AGIOS PHARMACEUTICALS, INC.",
-   "cik": 1439222,
-   "sponsor_names": [
-    "Agios Pharmaceuticals, Inc."
-   ],
-   "market_cap": 1819409587.9831142,
-   "cap_bucket": "Small",
-   "price": 30.420000076293945,
-   "currency": "USD",
-   "sector": "Biotechnology",
-   "rating": "buy",
-   "rating_mean": 1.6,
-   "analyst_count": 9,
-   "target_price": 45.22222,
-   "upside_pct": 48.7,
-   "rating_spread": [
-    0,
-    7,
-    3,
-    0,
-    0
-   ],
-   "areas": [
-    "Oncology"
-   ],
-   "trial_count": 1,
-   "trials": [
-    {
-     "nct_id": "NCT07859423",
-     "title": "A Study to Investigate AG-236 in Subjects \u226518 Years of Age With Polycythemia Vera",
-     "area": "Oncology",
-     "sponsor": "Agios Pharmaceuticals, Inc.",
-     "sponsor_is_industry": true,
-     "collaborators": [],
-     "is_platform": false,
-     "status": "NOT_YET_RECRUITING",
-     "start_date": "2026-11",
-     "primary_completion": "2030-08",
-     "pc_type": "ESTIMATED",
-     "has_results": false,
-     "results_posted": null,
-     "completion": "2032-08",
-     "last_update": "2026-12-02",
-     "conditions": [
-      "Polycythemia Vera"
-     ],
-     "enrollment": 245,
-     "interventions": [
-      "AG-236",
-      "Placebo"
-     ],
-     "url": "https://clinicaltrials.gov/study/NCT07859423",
-     "role": "lead"
-    }
-   ]
-  },
-  {
    "ticker": "NUVB",
    "name": "Nuvation Bio Inc.",
    "cik": null,
    "sponsor_names": [
     "Nuvation Bio Inc."
    ],
-   "market_cap": 1828631304.2405062,
+   "market_cap": 1826866343.982771,
    "cap_bucket": "Small",
-   "price": 5.179999828338623,
+   "price": 5.175000190734863,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "strong_buy",
    "rating_mean": 1.41667,
    "analyst_count": 10,
    "target_price": 12.4,
-   "upside_pct": 139.4,
+   "upside_pct": 139.6,
    "rating_spread": [
     3,
     8,
@@ -4126,22 +4068,80 @@
    ]
   },
   {
+   "ticker": "AGIO",
+   "name": "AGIOS PHARMACEUTICALS, INC.",
+   "cik": 1439222,
+   "sponsor_names": [
+    "Agios Pharmaceuticals, Inc."
+   ],
+   "market_cap": 1850510633.8817997,
+   "cap_bucket": "Small",
+   "price": 30.940000534057617,
+   "currency": "USD",
+   "sector": "Biotechnology",
+   "rating": "buy",
+   "rating_mean": 1.6,
+   "analyst_count": 9,
+   "target_price": 45.22222,
+   "upside_pct": 46.2,
+   "rating_spread": [
+    0,
+    7,
+    3,
+    0,
+    0
+   ],
+   "areas": [
+    "Oncology"
+   ],
+   "trial_count": 1,
+   "trials": [
+    {
+     "nct_id": "NCT07859423",
+     "title": "A Study to Investigate AG-236 in Subjects \u226518 Years of Age With Polycythemia Vera",
+     "area": "Oncology",
+     "sponsor": "Agios Pharmaceuticals, Inc.",
+     "sponsor_is_industry": true,
+     "collaborators": [],
+     "is_platform": false,
+     "status": "NOT_YET_RECRUITING",
+     "start_date": "2026-11",
+     "primary_completion": "2030-08",
+     "pc_type": "ESTIMATED",
+     "has_results": false,
+     "results_posted": null,
+     "completion": "2032-08",
+     "last_update": "2026-12-02",
+     "conditions": [
+      "Polycythemia Vera"
+     ],
+     "enrollment": 245,
+     "interventions": [
+      "AG-236",
+      "Placebo"
+     ],
+     "url": "https://clinicaltrials.gov/study/NCT07859423",
+     "role": "lead"
+    }
+   ]
+  },
+  {
    "ticker": "BHVN",
    "name": "Biohaven Ltd.",
    "cik": 1935979,
    "sponsor_names": [
     "Biohaven Pharmaceuticals, Inc."
    ],
-   "market_cap": 1851980689.6346111,
+   "market_cap": 1859533657.496787,
    "cap_bucket": "Small",
-   "price": 12.260000228881836,
+   "price": 12.3100004196167,
    "currency": "USD",
    "sector": "Biotechnology",
-   "rating": "buy",
-   "rating_mean": 1.82353,
+   "rating": "none",
+   "rating_mean": null,
    "analyst_count": 15,
    "target_price": 25.2,
-   "upside_pct": 105.5,
+   "upside_pct": 104.7,
    "rating_spread": [
     3,
     9,
@@ -4202,16 +4202,16 @@
    "sponsor_names": [
     "Sellas Life Sciences Group"
    ],
-   "market_cap": 2121344391.5334854,
+   "market_cap": 2062719629.0,
    "cap_bucket": "Mid",
-   "price": 9.770000457763672,
+   "price": 9.5,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "strong_buy",
    "rating_mean": 1.5,
    "analyst_count": 2,
    "target_price": 37.5,
-   "upside_pct": 283.8,
+   "upside_pct": 294.7,
    "rating_spread": [
     1,
     1,
@@ -4266,16 +4266,16 @@
    "sponsor_names": [
     "Lakefront Biotherapeutics NV"
    ],
-   "market_cap": 2184476028.5,
+   "market_cap": 2183838332.333153,
    "cap_bucket": "Mid",
-   "price": 34.25,
+   "price": 34.2400016784668,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "buy",
    "rating_mean": 2.5,
    "analyst_count": 3,
-   "target_price": 30.375315,
-   "upside_pct": -11.3,
+   "target_price": 30.25906,
+   "upside_pct": -11.6,
    "rating_spread": [
     1,
     2,
@@ -4317,140 +4317,22 @@
    ]
   },
   {
-   "ticker": "REPL",
-   "name": "Replimune, Inc.",
-   "cik": null,
-   "sponsor_names": [
-    "Replimune, Inc."
-   ],
-   "market_cap": 2203161367.2619095,
-   "cap_bucket": "Mid",
-   "price": 23.239999771118164,
-   "currency": "USD",
-   "sector": "Biotechnology",
-   "rating": "buy",
-   "rating_mean": 1.75,
-   "analyst_count": 6,
-   "target_price": 27.83333,
-   "upside_pct": 19.8,
-   "rating_spread": [
-    2,
-    5,
-    0,
-    1,
-    0
-   ],
-   "areas": [
-    "Melanoma",
-    "Oncology"
-   ],
-   "trial_count": 3,
-   "trials": [
-    {
-     "nct_id": "NCT06581406",
-     "title": "A Randomized, Phase 2/3 Study to Investigate the Efficacy and Safety of RP2 in Combination With Nivolumab in Immune Checkpoint Inhibitor-Na\u00efve Adult Patients With Metastatic Uveal Melanoma",
-     "area": "Oncology",
-     "sponsor": "Replimune, Inc.",
-     "sponsor_is_industry": true,
-     "collaborators": [],
-     "is_platform": false,
-     "status": "RECRUITING",
-     "start_date": "2024-12-17",
-     "primary_completion": "2030-01",
-     "pc_type": "ESTIMATED",
-     "has_results": false,
-     "results_posted": null,
-     "completion": "2031-10",
-     "last_update": "2026-04-02",
-     "conditions": [
-      "Metastatic Uveal Melanoma"
-     ],
-     "enrollment": 280,
-     "interventions": [
-      "RP2",
-      "Ipilimumab",
-      "Nivolumab"
-     ],
-     "url": "https://clinicaltrials.gov/study/NCT06581406",
-     "role": "lead"
-    },
-    {
-     "nct_id": "NCT06581406",
-     "title": "A Randomized, Phase 2/3 Study to Investigate the Efficacy and Safety of RP2 in Combination With Nivolumab in Immune Checkpoint Inhibitor-Na\u00efve Adult Patients With Metastatic Uveal Melanoma",
-     "area": "Melanoma",
-     "sponsor": "Replimune, Inc.",
-     "sponsor_is_industry": true,
-     "collaborators": [],
-     "is_platform": false,
-     "status": "RECRUITING",
-     "start_date": "2024-12-17",
-     "primary_completion": "2030-01",
-     "pc_type": "ESTIMATED",
-     "has_results": false,
-     "results_posted": null,
-     "completion": "2031-10",
-     "last_update": "2026-04-02",
-     "conditions": [
-      "Metastatic Uveal Melanoma"
-     ],
-     "enrollment": 280,
-     "interventions": [
-      "RP2",
-      "Ipilimumab",
-      "Nivolumab"
-     ],
-     "url": "https://clinicaltrials.gov/study/NCT06581406",
-     "role": "lead"
-    },
-    {
-     "nct_id": "NCT06264180",
-     "title": "VO and Nivolumab vs Physician's Choice in Advanced Melanoma That Progressed on Anti-PD-1 & Anti-CTLA-4 Drugs [IGNYTE-3]",
-     "area": "Melanoma",
-     "sponsor": "Replimune, Inc.",
-     "sponsor_is_industry": true,
-     "collaborators": [],
-     "is_platform": true,
-     "status": "RECRUITING",
-     "start_date": "2024-07-11",
-     "primary_completion": "2030-09-30",
-     "pc_type": "ESTIMATED",
-     "has_results": false,
-     "results_posted": null,
-     "completion": "2031-03-31",
-     "last_update": "2026-07-15",
-     "conditions": [
-      "Advanced Melanoma"
-     ],
-     "enrollment": 400,
-     "interventions": [
-      "Vusolimogene Oderparepvec",
-      "Nivolumab",
-      "Nivolumab + Relatlimab",
-      "Pembrolizumab",
-      "Single-agent chemotherapy"
-     ],
-     "url": "https://clinicaltrials.gov/study/NCT06264180",
-     "role": "lead"
-    }
-   ]
-  },
-  {
    "ticker": "RCUS",
    "name": "Arcus Biosciences, Inc.",
    "cik": 1724521,
    "sponsor_names": [
     "Arcus Biosciences, Inc."
    ],
-   "market_cap": 2213135720.701582,
+   "market_cap": 2187937335.787552,
    "cap_bucket": "Mid",
-   "price": 15.369999885559082,
+   "price": 15.194999694824219,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "none",
    "rating_mean": null,
    "analyst_count": 12,
    "target_price": 39.25,
-   "upside_pct": 155.4,
+   "upside_pct": 158.3,
    "rating_spread": [
     1,
     12,
@@ -4618,22 +4500,140 @@
    ]
   },
   {
+   "ticker": "REPL",
+   "name": "Replimune, Inc.",
+   "cik": null,
+   "sponsor_names": [
+    "Replimune, Inc."
+   ],
+   "market_cap": 2290434703.6622086,
+   "cap_bucket": "Mid",
+   "price": 24.160600662231445,
+   "currency": "USD",
+   "sector": "Biotechnology",
+   "rating": "buy",
+   "rating_mean": 1.75,
+   "analyst_count": 6,
+   "target_price": 27.83333,
+   "upside_pct": 15.2,
+   "rating_spread": [
+    2,
+    5,
+    0,
+    1,
+    0
+   ],
+   "areas": [
+    "Melanoma",
+    "Oncology"
+   ],
+   "trial_count": 3,
+   "trials": [
+    {
+     "nct_id": "NCT06581406",
+     "title": "A Randomized, Phase 2/3 Study to Investigate the Efficacy and Safety of RP2 in Combination With Nivolumab in Immune Checkpoint Inhibitor-Na\u00efve Adult Patients With Metastatic Uveal Melanoma",
+     "area": "Oncology",
+     "sponsor": "Replimune, Inc.",
+     "sponsor_is_industry": true,
+     "collaborators": [],
+     "is_platform": false,
+     "status": "RECRUITING",
+     "start_date": "2024-12-17",
+     "primary_completion": "2030-01",
+     "pc_type": "ESTIMATED",
+     "has_results": false,
+     "results_posted": null,
+     "completion": "2031-10",
+     "last_update": "2026-04-02",
+     "conditions": [
+      "Metastatic Uveal Melanoma"
+     ],
+     "enrollment": 280,
+     "interventions": [
+      "RP2",
+      "Ipilimumab",
+      "Nivolumab"
+     ],
+     "url": "https://clinicaltrials.gov/study/NCT06581406",
+     "role": "lead"
+    },
+    {
+     "nct_id": "NCT06581406",
+     "title": "A Randomized, Phase 2/3 Study to Investigate the Efficacy and Safety of RP2 in Combination With Nivolumab in Immune Checkpoint Inhibitor-Na\u00efve Adult Patients With Metastatic Uveal Melanoma",
+     "area": "Melanoma",
+     "sponsor": "Replimune, Inc.",
+     "sponsor_is_industry": true,
+     "collaborators": [],
+     "is_platform": false,
+     "status": "RECRUITING",
+     "start_date": "2024-12-17",
+     "primary_completion": "2030-01",
+     "pc_type": "ESTIMATED",
+     "has_results": false,
+     "results_posted": null,
+     "completion": "2031-10",
+     "last_update": "2026-04-02",
+     "conditions": [
+      "Metastatic Uveal Melanoma"
+     ],
+     "enrollment": 280,
+     "interventions": [
+      "RP2",
+      "Ipilimumab",
+      "Nivolumab"
+     ],
+     "url": "https://clinicaltrials.gov/study/NCT06581406",
+     "role": "lead"
+    },
+    {
+     "nct_id": "NCT06264180",
+     "title": "VO and Nivolumab vs Physician's Choice in Advanced Melanoma That Progressed on Anti-PD-1 & Anti-CTLA-4 Drugs [IGNYTE-3]",
+     "area": "Melanoma",
+     "sponsor": "Replimune, Inc.",
+     "sponsor_is_industry": true,
+     "collaborators": [],
+     "is_platform": true,
+     "status": "RECRUITING",
+     "start_date": "2024-07-11",
+     "primary_completion": "2030-09-30",
+     "pc_type": "ESTIMATED",
+     "has_results": false,
+     "results_posted": null,
+     "completion": "2031-03-31",
+     "last_update": "2026-07-15",
+     "conditions": [
+      "Advanced Melanoma"
+     ],
+     "enrollment": 400,
+     "interventions": [
+      "Vusolimogene Oderparepvec",
+      "Nivolumab",
+      "Nivolumab + Relatlimab",
+      "Pembrolizumab",
+      "Single-agent chemotherapy"
+     ],
+     "url": "https://clinicaltrials.gov/study/NCT06264180",
+     "role": "lead"
+    }
+   ]
+  },
+  {
    "ticker": "PVLA",
    "name": "PALVELLA THERAPEUTICS, INC.",
    "cik": 1583648,
    "sponsor_names": [
     "Palvella Therapeutics, Inc."
    ],
-   "market_cap": 2383539458.4619904,
+   "market_cap": 2386317000.9815826,
    "cap_bucket": "Mid",
-   "price": 163.0500030517578,
+   "price": 163.24000549316406,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "strong_buy",
    "rating_mean": 1.0,
    "analyst_count": 16,
    "target_price": 233.875,
-   "upside_pct": 43.4,
+   "upside_pct": 43.3,
    "rating_spread": [
     0,
     17,
@@ -4681,16 +4681,16 @@
    "sponsor_names": [
     "Celldex Therapeutics"
    ],
-   "market_cap": 2474836196.1696434,
+   "market_cap": 2421891378.2837296,
    "cap_bucket": "Mid",
-   "price": 28.280000686645508,
+   "price": 27.674999237060547,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "strong_buy",
    "rating_mean": 1.26667,
    "analyst_count": 14,
    "target_price": 60.07143,
-   "upside_pct": 112.4,
+   "upside_pct": 117.1,
    "rating_spread": [
     2,
     12,
@@ -4823,16 +4823,16 @@
    "sponsor_names": [
     "IDEAYA Biosciences"
    ],
-   "market_cap": 2572075731.886053,
+   "market_cap": 2523728444.386053,
    "cap_bucket": "Mid",
-   "price": 26.600000381469727,
+   "price": 26.100000381469727,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "none",
    "rating_mean": null,
    "analyst_count": 13,
    "target_price": 50.0,
-   "upside_pct": 88.0,
+   "upside_pct": 91.6,
    "rating_spread": [
     3,
     11,
@@ -5025,16 +5025,16 @@
    "sponsor_names": [
     "Veracyte, Inc."
    ],
-   "market_cap": 2737997661.026306,
+   "market_cap": 2714595897.9473877,
    "cap_bucket": "Mid",
-   "price": 33.93000030517578,
+   "price": 33.63999938964844,
    "currency": "USD",
    "sector": "Diagnostics & Research",
    "rating": "buy",
    "rating_mean": 1.66667,
    "analyst_count": 10,
    "target_price": 39.5,
-   "upside_pct": 16.4,
+   "upside_pct": 17.4,
    "rating_spread": [
     2,
     7,
@@ -5125,16 +5125,16 @@
    "sponsor_names": [
     "Iovance Biotherapeutics, Inc."
    ],
-   "market_cap": 2910100882.1411066,
+   "market_cap": 2893908022.45168,
    "cap_bucket": "Mid",
-   "price": 6.289999961853027,
+   "price": 6.255000114440918,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "buy",
    "rating_mean": 1.8,
    "analyst_count": 10,
    "target_price": 14.1,
-   "upside_pct": 124.2,
+   "upside_pct": 125.4,
    "rating_spread": [
     2,
     5,
@@ -5163,7 +5163,7 @@
      "has_results": false,
      "results_posted": null,
      "completion": "2030-03-01",
-     "last_update": "2026-09-24",
+     "last_update": "2026-12-29",
      "conditions": [
       "Metastatic Melanoma",
       "Unresectable Melanoma",
@@ -5192,7 +5192,7 @@
      "has_results": false,
      "results_posted": null,
      "completion": "2030-03-01",
-     "last_update": "2026-09-24",
+     "last_update": "2026-12-29",
      "conditions": [
       "Metastatic Melanoma",
       "Unresectable Melanoma",
@@ -5215,16 +5215,16 @@
    "sponsor_names": [
     "Celcuity Inc"
    ],
-   "market_cap": 2934314712.731758,
+   "market_cap": 2936279810.268242,
    "cap_bucket": "Mid",
-   "price": 59.72999954223633,
+   "price": 59.77000045776367,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "none",
    "rating_mean": null,
    "analyst_count": 13,
    "target_price": 150.84615,
-   "upside_pct": 152.5,
+   "upside_pct": 152.4,
    "rating_spread": [
     3,
     10,
@@ -5304,16 +5304,16 @@
    "sponsor_names": [
     "Enliven Therapeutics"
    ],
-   "market_cap": 3619408614.219452,
+   "market_cap": 3562004501.0972595,
    "cap_bucket": "Mid",
-   "price": 49.18000030517578,
+   "price": 48.400001525878906,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "strong_buy",
    "rating_mean": 1.21429,
    "analyst_count": 12,
    "target_price": 74.33333,
-   "upside_pct": 51.1,
+   "upside_pct": 53.6,
    "rating_spread": [
     3,
     11,
@@ -5364,16 +5364,16 @@
    "sponsor_names": [
     "ImmunityBio, Inc."
    ],
-   "market_cap": 4031900776.088256,
+   "market_cap": 4000092297.7769723,
    "cap_bucket": "Mid",
-   "price": 3.7899999618530273,
+   "price": 3.7600998878479004,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "none",
    "rating_mean": null,
    "analyst_count": 4,
    "target_price": 14.25,
-   "upside_pct": 276.0,
+   "upside_pct": 279.0,
    "rating_spread": [
     1,
     3,
@@ -5451,16 +5451,16 @@
    "sponsor_names": [
     "Arcutis Biotherapeutics, Inc."
    ],
-   "market_cap": 4207159005.79652,
+   "market_cap": 4162267526.9680405,
    "cap_bucket": "Mid",
-   "price": 33.27000045776367,
+   "price": 32.915000915527344,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "strong_buy",
    "rating_mean": 1.5,
    "analyst_count": 8,
    "target_price": 41.25,
-   "upside_pct": 24.0,
+   "upside_pct": 25.3,
    "rating_spread": [
     2,
     5,
@@ -5511,16 +5511,16 @@
    "sponsor_names": [
     "Ionis Pharmaceuticals, Inc."
    ],
-   "market_cap": 4471735998.531914,
+   "market_cap": 4420107106.476593,
    "cap_bucket": "Mid",
-   "price": 26.850000381469727,
+   "price": 26.540000915527344,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "buy",
    "rating_mean": 1.64,
    "analyst_count": 23,
    "target_price": 63.05043,
-   "upside_pct": 134.8,
+   "upside_pct": 137.6,
    "rating_spread": [
     8,
     13,
@@ -5622,16 +5622,16 @@
    "sponsor_names": [
     "Cogent Biosciences, Inc."
    ],
-   "market_cap": 4574314302.376678,
+   "market_cap": 4521245941.417786,
    "cap_bucket": "Mid",
-   "price": 26.290000915527344,
+   "price": 25.985000610351562,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "strong_buy",
    "rating_mean": 1.5,
    "analyst_count": 11,
    "target_price": 49.0,
-   "upside_pct": 86.4,
+   "upside_pct": 88.6,
    "rating_spread": [
     2,
     8,
@@ -5685,16 +5685,16 @@
    "sponsor_names": [
     "Grifols Therapeutics LLC"
    ],
-   "market_cap": 4648845424.320459,
+   "market_cap": 4710852865.993559,
    "cap_bucket": "Mid",
-   "price": 6.829999923706055,
+   "price": 6.92110013961792,
    "currency": "USD",
    "sector": "Drug Manufacturers - General",
    "rating": "hold",
    "rating_mean": 3.5,
    "analyst_count": 2,
    "target_price": 7.7,
-   "upside_pct": 12.7,
+   "upside_pct": 11.3,
    "rating_spread": [
     0,
     0,
@@ -5747,16 +5747,16 @@
    "sponsor_names": [
     "Relay Therapeutics, Inc."
    ],
-   "market_cap": 5570388036.405563,
+   "market_cap": 5591379455.781479,
    "cap_bucket": "Mid",
-   "price": 25.209999084472656,
+   "price": 25.30500030517578,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "strong_buy",
    "rating_mean": 1.25,
    "analyst_count": 12,
    "target_price": 32.91667,
-   "upside_pct": 30.6,
+   "upside_pct": 30.1,
    "rating_spread": [
     3,
     9,
@@ -5900,16 +5900,16 @@
    "sponsor_names": [
     "Erasca, Inc."
    ],
-   "market_cap": 7182715121.006012,
+   "market_cap": 7048228797.003006,
    "cap_bucket": "Mid",
-   "price": 18.959999084472656,
+   "price": 18.604999542236328,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "buy",
    "rating_mean": 1.6,
    "analyst_count": 10,
    "target_price": 25.4,
-   "upside_pct": 34.0,
+   "upside_pct": 36.5,
    "rating_spread": [
     2,
     6,
@@ -5984,22 +5984,82 @@
    ]
   },
   {
+   "ticker": "IMVT",
+   "name": "Immunovant, Inc.",
+   "cik": 1764013,
+   "sponsor_names": [
+    "Immunovant Sciences GmbH"
+   ],
+   "market_cap": 7307325619.179497,
+   "cap_bucket": "Mid",
+   "price": 35.310001373291016,
+   "currency": "USD",
+   "sector": "Biotechnology",
+   "rating": "buy",
+   "rating_mean": 1.58824,
+   "analyst_count": 16,
+   "target_price": 48.5625,
+   "upside_pct": 37.5,
+   "rating_spread": [
+    2,
+    11,
+    4,
+    0,
+    0
+   ],
+   "areas": [
+    "Oncology"
+   ],
+   "trial_count": 1,
+   "trials": [
+    {
+     "nct_id": "NCT07039916",
+     "title": "Study to Assess the Efficacy and Safety of IMVT-1402 in Participants With Mild to Severe Generalized Myasthenia Gravis",
+     "area": "Oncology",
+     "sponsor": "Immunovant Sciences GmbH",
+     "sponsor_is_industry": true,
+     "collaborators": [],
+     "is_platform": false,
+     "status": "RECRUITING",
+     "start_date": "2025-05-27",
+     "primary_completion": "2027-12",
+     "pc_type": "ESTIMATED",
+     "has_results": false,
+     "results_posted": null,
+     "completion": "2028-12",
+     "last_update": "2026-12-04",
+     "conditions": [
+      "Generalized Myasthenia Gravis"
+     ],
+     "enrollment": 231,
+     "interventions": [
+      "IMVT-1402",
+      "IMVT-1402",
+      "Placebo",
+      "IMVT-1402"
+     ],
+     "url": "https://clinicaltrials.gov/study/NCT07039916",
+     "role": "lead"
+    }
+   ]
+  },
+  {
    "ticker": "AXSM",
    "name": "Axsome Therapeutics, Inc.",
    "cik": 1579428,
    "sponsor_names": [
     "Axsome Therapeutics, Inc."
    ],
-   "market_cap": 7398187569.20517,
+   "market_cap": 7361630996.988449,
    "cap_bucket": "Mid",
-   "price": 140.64999389648438,
+   "price": 139.9550018310547,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "strong_buy",
    "rating_mean": 1.19048,
    "analyst_count": 21,
    "target_price": 263.4762,
-   "upside_pct": 87.3,
+   "upside_pct": 88.3,
    "rating_spread": [
     2,
     18,
@@ -6068,82 +6128,22 @@
    ]
   },
   {
-   "ticker": "IMVT",
-   "name": "Immunovant, Inc.",
-   "cik": 1764013,
-   "sponsor_names": [
-    "Immunovant Sciences GmbH"
-   ],
-   "market_cap": 7460466518.011391,
-   "cap_bucket": "Mid",
-   "price": 36.04999923706055,
-   "currency": "USD",
-   "sector": "Biotechnology",
-   "rating": "buy",
-   "rating_mean": 1.58824,
-   "analyst_count": 16,
-   "target_price": 48.5625,
-   "upside_pct": 34.7,
-   "rating_spread": [
-    2,
-    11,
-    4,
-    0,
-    0
-   ],
-   "areas": [
-    "Oncology"
-   ],
-   "trial_count": 1,
-   "trials": [
-    {
-     "nct_id": "NCT07039916",
-     "title": "Study to Assess the Efficacy and Safety of IMVT-1402 in Participants With Mild to Severe Generalized Myasthenia Gravis",
-     "area": "Oncology",
-     "sponsor": "Immunovant Sciences GmbH",
-     "sponsor_is_industry": true,
-     "collaborators": [],
-     "is_platform": false,
-     "status": "RECRUITING",
-     "start_date": "2025-05-27",
-     "primary_completion": "2027-12",
-     "pc_type": "ESTIMATED",
-     "has_results": false,
-     "results_posted": null,
-     "completion": "2028-12",
-     "last_update": "2026-12-04",
-     "conditions": [
-      "Generalized Myasthenia Gravis"
-     ],
-     "enrollment": 231,
-     "interventions": [
-      "IMVT-1402",
-      "IMVT-1402",
-      "Placebo",
-      "IMVT-1402"
-     ],
-     "url": "https://clinicaltrials.gov/study/NCT07039916",
-     "role": "lead"
-    }
-   ]
-  },
-  {
    "ticker": "CORT",
    "name": "CORCEPT THERAPEUTICS INC",
    "cik": 1088856,
    "sponsor_names": [
     "Corcept Therapeutics"
    ],
-   "market_cap": 8688688356.711227,
+   "market_cap": 8593472551.28675,
    "cap_bucket": "Mid",
-   "price": 79.38999938964844,
+   "price": 78.5199966430664,
    "currency": "USD",
    "sector": "Biotechnology",
-   "rating": "buy",
-   "rating_mean": 2.0,
+   "rating": "none",
+   "rating_mean": null,
    "analyst_count": 5,
    "target_price": 142.6,
-   "upside_pct": 79.6,
+   "upside_pct": 81.6,
    "rating_spread": [
     1,
     3,
@@ -6195,16 +6195,16 @@
    "sponsor_names": [
     "Protagonist Therapeutics, Inc."
    ],
-   "market_cap": 9752007971.766296,
+   "market_cap": 9748417597.605988,
    "cap_bucket": "Mid",
-   "price": 149.41000366210938,
+   "price": 149.35499572753906,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "strong_buy",
    "rating_mean": 1.21429,
    "analyst_count": 14,
    "target_price": 183.35715,
-   "upside_pct": 22.7,
+   "upside_pct": 22.8,
    "rating_spread": [
     3,
     11,
@@ -6279,16 +6279,16 @@
    "sponsor_names": [
     "Halozyme Therapeutics"
    ],
-   "market_cap": 11670063669.586182,
+   "market_cap": 11732769517.51709,
    "cap_bucket": "Large",
-   "price": 102.36000061035156,
+   "price": 102.91000366210938,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "none",
    "rating_mean": null,
    "analyst_count": 9,
    "target_price": 120.11111,
-   "upside_pct": 17.3,
+   "upside_pct": 16.7,
    "rating_spread": [
     1,
     4,
@@ -6369,16 +6369,16 @@
    "sponsor_names": [
     "Jazz Pharmaceuticals"
    ],
-   "market_cap": 15306521770.87677,
+   "market_cap": 15208954137.591553,
    "cap_bucket": "Large",
-   "price": 238.4600067138672,
+   "price": 236.94000244140625,
    "currency": "USD",
    "sector": "Biotechnology",
-   "rating": "strong_buy",
-   "rating_mean": 1.5,
+   "rating": "none",
+   "rating_mean": null,
    "analyst_count": 22,
    "target_price": 297.72726,
-   "upside_pct": 24.9,
+   "upside_pct": 25.7,
    "rating_spread": [
     7,
     13,
@@ -6689,16 +6689,16 @@
    "sponsor_names": [
     "Exelixis"
    ],
-   "market_cap": 16446334695.331078,
+   "market_cap": 16378011942.59594,
    "cap_bucket": "Large",
-   "price": 67.4000015258789,
+   "price": 67.12000274658203,
    "currency": "USD",
    "sector": "Biotechnology",
-   "rating": "buy",
-   "rating_mean": 2.41176,
+   "rating": "none",
+   "rating_mean": null,
    "analyst_count": 14,
    "target_price": 61.35714,
-   "upside_pct": -9.0,
+   "upside_pct": -8.6,
    "rating_spread": [
     1,
     5,
@@ -7086,16 +7086,16 @@
    "sponsor_names": [
     "Summit Therapeutics"
    ],
-   "market_cap": 17602804018.231434,
+   "market_cap": 17438852476.05858,
    "cap_bucket": "Large",
-   "price": 22.010000228881836,
+   "price": 21.80500030517578,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "buy",
    "rating_mean": 1.75,
    "analyst_count": 13,
-   "target_price": 31.028948,
-   "upside_pct": 41.0,
+   "target_price": 30.922293,
+   "upside_pct": 41.8,
    "rating_spread": [
     1,
     10,
@@ -7316,16 +7316,16 @@
    "sponsor_names": [
     "BioNTech SE"
    ],
-   "market_cap": 20265648903.568268,
+   "market_cap": 20461512392.753296,
    "cap_bucket": "Large",
-   "price": 81.73999786376953,
+   "price": 82.52999877929688,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "buy",
    "rating_mean": 1.7619,
    "analyst_count": 20,
-   "target_price": 110.99909,
-   "upside_pct": 35.8,
+   "target_price": 110.59777,
+   "upside_pct": 34.0,
    "rating_spread": [
     0,
     13,
@@ -7745,16 +7745,16 @@
    "sponsor_names": [
     "Incyte Corporation"
    ],
-   "market_cap": 23249133539.88208,
+   "market_cap": 23296015697.29422,
    "cap_bucket": "Large",
-   "price": 114.05999755859375,
+   "price": 114.29000091552734,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "buy",
    "rating_mean": 2.2069,
    "analyst_count": 25,
    "target_price": 135.16,
-   "upside_pct": 18.5,
+   "upside_pct": 18.3,
    "rating_spread": [
     2,
     11,
@@ -8013,16 +8013,16 @@
    "sponsor_names": [
     "Guardant Health, Inc."
    ],
-   "market_cap": 23706160821.245956,
+   "market_cap": 23542465947.504044,
    "cap_bucket": "Large",
-   "price": 175.22999572753906,
+   "price": 174.02000427246094,
    "currency": "USD",
    "sector": "Diagnostics & Research",
    "rating": "strong_buy",
    "rating_mean": 1.25926,
    "analyst_count": 26,
    "target_price": 202.26923,
-   "upside_pct": 15.4,
+   "upside_pct": 16.2,
    "rating_spread": [
     4,
     22,
@@ -8107,16 +8107,16 @@
    "sponsor_names": [
     "Revolution Medicines, Inc."
    ],
-   "market_cap": 39146748727.899216,
+   "market_cap": 37879275583.10486,
    "cap_bucket": "Large",
-   "price": 180.99000549316406,
+   "price": 175.1300048828125,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "strong_buy",
    "rating_mean": 1.26923,
    "analyst_count": 25,
    "target_price": 270.89,
-   "upside_pct": 49.7,
+   "upside_pct": 54.7,
    "rating_spread": [
     5,
     20,
@@ -8408,16 +8408,16 @@
    "sponsor_names": [
     "Natera, Inc."
    ],
-   "market_cap": 44659941006.730225,
+   "market_cap": 44485938236.6423,
    "cap_bucket": "Large",
-   "price": 307.989990234375,
+   "price": 306.7900085449219,
    "currency": "USD",
    "sector": "Diagnostics & Research",
    "rating": "strong_buy",
    "rating_mean": 1.41667,
    "analyst_count": 23,
    "target_price": 397.56522,
-   "upside_pct": 29.1,
+   "upside_pct": 29.6,
    "rating_spread": [
     4,
     17,
@@ -8476,14 +8476,14 @@
       "Natera, Inc."
      ],
      "is_platform": false,
-     "status": "NOT_YET_RECRUITING",
-     "start_date": "2026-09-25",
-     "primary_completion": "2032-06-25",
+     "status": "RECRUITING",
+     "start_date": "2026-11-16",
+     "primary_completion": "2032-11-25",
      "pc_type": "ESTIMATED",
      "has_results": false,
      "results_posted": null,
-     "completion": "2032-06-25",
-     "last_update": "2026-07-21",
+     "completion": "2032-11-25",
+     "last_update": "2026-12-29",
      "conditions": [
       "Metastatic Invasive Breast Cancer"
      ],
@@ -8642,16 +8642,16 @@
    "sponsor_names": [
     "Veeva Systems"
    ],
-   "market_cap": 45472103083.360016,
+   "market_cap": 45200245932.0,
    "cap_bucket": "Large",
-   "price": 277.6600036621094,
+   "price": 276.0,
    "currency": "USD",
    "sector": "Health Information Services",
    "rating": "buy",
    "rating_mean": 1.96667,
    "analyst_count": 28,
    "target_price": 319.47644,
-   "upside_pct": 15.1,
+   "upside_pct": 15.8,
    "rating_spread": [
     7,
     13,
@@ -8777,22 +8777,22 @@
   },
   {
    "ticker": "ONC",
-   "name": "BeiGene",
-   "cik": null,
+   "name": "BeOne Medicines Ltd.",
+   "cik": 1651308,
    "sponsor_names": [
     "BeOne Medicines",
     "BeiGene"
    ],
-   "market_cap": 51038497455.39679,
+   "market_cap": 51499968304.70642,
    "cap_bucket": "Large",
-   "price": 446.82000732421875,
+   "price": 450.8599853515625,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "strong_buy",
    "rating_mean": 1.32143,
    "analyst_count": 28,
    "target_price": 488.8793,
-   "upside_pct": 9.4,
+   "upside_pct": 8.4,
    "rating_spread": [
     7,
     20,
@@ -8805,6 +8805,37 @@
    ],
    "trial_count": 20,
    "trials": [
+    {
+     "nct_id": "NCT07997977",
+     "title": "A Study to Evaluate the Safety and Efficacy of Tacabrutideg Plus Sonrotoclax Compared to Investigator's Choice in Patients With Relapsed/Refractory Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma",
+     "area": "Oncology",
+     "sponsor": "BeOne Medicines",
+     "sponsor_is_industry": true,
+     "collaborators": [],
+     "is_platform": true,
+     "status": "RECRUITING",
+     "start_date": "2026-12",
+     "primary_completion": "2030-10-31",
+     "pc_type": "ESTIMATED",
+     "has_results": false,
+     "results_posted": null,
+     "completion": "2030-10-31",
+     "last_update": "2026-12-16",
+     "conditions": [
+      "Chronic Lymphocytic Leukemia",
+      "Small Lymphocytic Lymphoma"
+     ],
+     "enrollment": 360,
+     "interventions": [
+      "Tacabrutideg",
+      "Sonrotoclax",
+      "Venetoclax",
+      "Rituximab",
+      "Pirtobrutinib"
+     ],
+     "url": "https://clinicaltrials.gov/study/NCT07997977",
+     "role": "lead"
+    },
     {
      "nct_id": "NCT07989293",
      "title": "A Study of Zoldonrasib + Cetuximab + Chemotherapy Compared to Chemotherapy With or Without Bevacizumab as First Line Treatment in RAS G12D-Mutated Metastatic Colorectal Cancer (CRC) (RASonate 312)",
@@ -8835,37 +8866,6 @@
       "Bevacizumab"
      ],
      "url": "https://clinicaltrials.gov/study/NCT07989293",
-     "role": "lead"
-    },
-    {
-     "nct_id": "NCT07997977",
-     "title": "A Study to Evaluate the Safety and Efficacy of Tacabrutideg Plus Sonrotoclax Compared to Investigator's Choice in Patients With Relapsed/Refractory Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma",
-     "area": "Oncology",
-     "sponsor": "BeOne Medicines",
-     "sponsor_is_industry": true,
-     "collaborators": [],
-     "is_platform": true,
-     "status": "RECRUITING",
-     "start_date": "2026-12",
-     "primary_completion": "2030-10-31",
-     "pc_type": "ESTIMATED",
-     "has_results": false,
-     "results_posted": null,
-     "completion": "2030-10-31",
-     "last_update": "2026-12-16",
-     "conditions": [
-      "Chronic Lymphocytic Leukemia",
-      "Small Lymphocytic Lymphoma"
-     ],
-     "enrollment": 360,
-     "interventions": [
-      "Tacabrutideg",
-      "Sonrotoclax",
-      "Venetoclax",
-      "Rituximab",
-      "Pirtobrutinib"
-     ],
-     "url": "https://clinicaltrials.gov/study/NCT07997977",
      "role": "lead"
     },
     {
@@ -9415,15 +9415,15 @@
    "sponsor_names": [
     "Takeda"
    ],
-   "market_cap": 68850045023.18643,
+   "market_cap": 68866022924.67543,
    "cap_bucket": "Large",
-   "price": 21.549999237060547,
+   "price": 21.55500030517578,
    "currency": "USD",
    "sector": "Drug Manufacturers - Specialty & Generic",
-   "rating": "strong_buy",
-   "rating_mean": 1.0,
+   "rating": "none",
+   "rating_mean": null,
    "analyst_count": 3,
-   "target_price": 25.286184,
+   "target_price": 25.291313,
    "upside_pct": 17.3,
    "rating_spread": [
     0,
@@ -9661,16 +9661,16 @@
    "sponsor_names": [
     "ModernaTX, Inc."
    ],
-   "market_cap": 95013100313.03253,
+   "market_cap": 101284725425.53253,
    "cap_bucket": "Large",
-   "price": 234.82000732421875,
+   "price": 250.32000732421875,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "hold",
    "rating_mean": 3.0,
    "analyst_count": 19,
    "target_price": 169.89474,
-   "upside_pct": -27.6,
+   "upside_pct": -32.1,
    "rating_spread": [
     1,
     3,
@@ -9846,16 +9846,16 @@
    "sponsor_names": [
     "Regeneron Pharmaceuticals"
    ],
-   "market_cap": 107585773360.0,
+   "market_cap": 108629040977.08301,
    "cap_bucket": "Large",
-   "price": 1040.0,
+   "price": 1050.0849609375,
    "currency": "USD",
    "sector": "Biotechnology",
    "rating": "buy",
    "rating_mean": 1.7931,
    "analyst_count": 27,
    "target_price": 1043.9796,
-   "upside_pct": 0.4,
+   "upside_pct": -0.6,
    "rating_spread": [
     4,
     16,
@@ -10977,16 +10977,16 @@
    "sponsor_names": [
     "Bristol-Myers Squibb"
    ],
-   "market_cap": 116369806982.6355,
+   "market_cap": 115603274796.0105,
    "cap_bucket": "Large",
-   "price": 56.93000030517578,
+   "price": 56.55500030517578,
    "currency": "USD",
    "sector": "Drug Manufacturers - General",
    "rating": "buy",
    "rating_mean": 2.5,
    "analyst_count": 24,
    "target_price": 64.125,
-   "upside_pct": 12.6,
+   "upside_pct": 13.4,
    "rating_spread": [
     3,
     6,
@@ -12256,16 +12256,16 @@
    "sponsor_names": [
     "Sanofi"
    ],
-   "market_cap": 128436388308.40485,
+   "market_cap": 128652530691.43657,
    "cap_bucket": "Large",
-   "price": 53.47999954223633,
+   "price": 53.56999969482422,
    "currency": "USD",
    "sector": "Drug Manufacturers - General",
-   "rating": "buy",
-   "rating_mean": 1.8,
+   "rating": "none",
+   "rating_mean": null,
    "analyst_count": 9,
    "target_price": 62.00556,
-   "upside_pct": 15.9,
+   "upside_pct": 15.7,
    "rating_spread": [
     2,
     5,
@@ -12926,16 +12926,16 @@
    "sponsor_names": [
     "Pfizer"
    ],
-   "market_cap": 152300087831.98105,
+   "market_cap": 152385593030.66962,
    "cap_bucket": "Large",
-   "price": 26.719999313354492,
+   "price": 26.735000610351562,
    "currency": "USD",
    "sector": "Drug Manufacturers - General",
    "rating": "buy",
    "rating_mean": 2.39286,
    "analyst_count": 26,
    "target_price": 29.68269,
-   "upside_pct": 11.1,
+   "upside_pct": 11.0,
    "rating_spread": [
     2,
     9,
@@ -14052,7 +14052,7 @@
      "has_results": false,
      "results_posted": null,
      "completion": "2027-08-28",
-     "last_update": "2026-12-11",
+     "last_update": "2026-12-29",
      "conditions": [
       "Prostate Cancer"
      ],
@@ -14081,7 +14081,7 @@
      "has_results": false,
      "results_posted": null,
      "completion": "2027-08-28",
-     "last_update": "2026-12-11",
+     "last_update": "2026-12-29",
      "conditions": [
       "Prostate Cancer"
      ],
@@ -14507,16 +14507,16 @@
    "sponsor_names": [
     "Gilead Sciences"
    ],
-   "market_cap": 205400082048.8261,
+   "market_cap": 205846604706.90872,
    "cap_bucket": "Large",
-   "price": 165.60000610351562,
+   "price": 165.9600067138672,
    "currency": "USD",
    "sector": "Drug Manufacturers - General",
    "rating": "buy",
    "rating_mean": 1.68966,
    "analyst_count": 26,
    "target_price": 178.5,
-   "upside_pct": 7.8,
+   "upside_pct": 7.6,
    "rating_spread": [
     6,
     16,
@@ -14959,16 +14959,16 @@
    "sponsor_names": [
     "Amgen"
    ],
-   "market_cap": 256840995533.4842,
+   "market_cap": 257917420623.55408,
    "cap_bucket": "Large",
-   "price": 474.8299865722656,
+   "price": 476.82000732421875,
    "currency": "USD",
    "sector": "Drug Manufacturers - General",
    "rating": "hold",
    "rating_mean": 2.6,
    "analyst_count": 30,
    "target_price": 445.71234,
-   "upside_pct": -6.1,
+   "upside_pct": -6.5,
    "rating_spread": [
     4,
     9,
@@ -15690,16 +15690,16 @@
    "sponsor_names": [
     "AstraZeneca"
    ],
-   "market_cap": 276343738145.0088,
+   "market_cap": 274040637796.9912,
    "cap_bucket": "Large",
-   "price": 178.17999267578125,
+   "price": 176.69500732421875,
    "currency": "USD",
    "sector": "Drug Manufacturers - General",
    "rating": "buy",
    "rating_mean": 1.66667,
    "analyst_count": 12,
    "target_price": 212.08833,
-   "upside_pct": 19.0,
+   "upside_pct": 20.0,
    "rating_spread": [
     2,
     8,
@@ -15711,7 +15711,7 @@
     "Allergy",
     "Oncology"
    ],
-   "trial_count": 172,
+   "trial_count": 171,
    "trials": [
     {
      "nct_id": "NCT07637513",
@@ -15865,6 +15865,38 @@
      "role": "lead"
     },
     {
+     "nct_id": "NCT07717450",
+     "title": "Rising ctDNA to Tailor Endocrine Therapy Switch in Patients With ER+/HER2- Metastatic Breast Cancer.",
+     "area": "Oncology",
+     "sponsor": "UNICANCER",
+     "sponsor_is_industry": false,
+     "collaborators": [
+      "AstraZeneca",
+      "Natera, Inc."
+     ],
+     "is_platform": false,
+     "status": "RECRUITING",
+     "start_date": "2026-11-16",
+     "primary_completion": "2032-11-25",
+     "pc_type": "ESTIMATED",
+     "has_results": false,
+     "results_posted": null,
+     "completion": "2032-11-25",
+     "last_update": "2026-12-29",
+     "conditions": [
+      "Metastatic Invasive Breast Cancer"
+     ],
+     "enrollment": 370,
+     "interventions": [
+      "Tumor assessment",
+      "Completion of Quality-of-life questionnaires",
+      "ECG",
+      "Visual Acuity assessment"
+     ],
+     "url": "https://clinicaltrials.gov/study/NCT07717450",
+     "role": "partner"
+    },
+    {
      "nct_id": "NCT07683754",
      "title": "T-DXd Based Therapy Followed by Endocrine Therapy Plus Dual HER2 Blockade in First-line HER2+/ HR+ Metastatic Breast Cancer and Retreatment With T-DXd",
      "area": "Oncology",
@@ -15926,38 +15958,6 @@
      ],
      "url": "https://clinicaltrials.gov/study/NCT07877818",
      "role": "lead"
-    },
-    {
-     "nct_id": "NCT07717450",
-     "title": "Rising ctDNA to Tailor Endocrine Therapy Switch in Patients With ER+/HER2- Metastatic Breast Cancer.",
-     "area": "Oncology",
-     "sponsor": "UNICANCER",
-     "sponsor_is_industry": false,
-     "collaborators": [
-      "AstraZeneca",
-      "Natera, Inc."
-     ],
-     "is_platform": false,
-     "status": "NOT_YET_RECRUITING",
-     "start_date": "2026-09-25",
-     "primary_completion": "2032-06-25",
-     "pc_type": "ESTIMATED",
-     "has_results": false,
-     "results_posted": null,
-     "completion": "2032-06-25",
-     "last_update": "2026-07-21",
-     "conditions": [
-      "Metastatic Invasive Breast Cancer"
-     ],
-     "enrollment": 370,
-     "interventions": [
-      "Tumor assessment",
-      "Completion of Quality-of-life questionnaires",
-      "ECG",
-      "Visual Acuity assessment"
-     ],
-     "url": "https://clinicaltrials.gov/study/NCT07717450",
-     "role": "partner"
     },
     {
      "nct_id": "NCT07735637",
@@ -16149,7 +16149,7 @@
      "has_results": false,
      "results_posted": null,
      "completion": "2029-12-27",
-     "last_update": "2026-12-07",
+     "last_update": "2026-12-29",
      "conditions": [
       "Asthma",
       "Eosinophilic Granulomatosis With Polyangiitis (EGPA)",
@@ -18456,6 +18456,32 @@
      "role": "lead"
     },
     {
+     "nct_id": "NCT05303532",
+     "title": "Roll Over StudY for Patients Who Have Completed a Previous Oncology Study With Durvalumab",
+     "area": "Oncology",
+     "sponsor": "AstraZeneca",
+     "sponsor_is_industry": true,
+     "collaborators": [],
+     "is_platform": false,
+     "status": "ENROLLING_BY_INVITATION",
+     "start_date": "2022-04-19",
+     "primary_completion": "2026-12-31",
+     "pc_type": "ESTIMATED",
+     "has_results": false,
+     "results_posted": null,
+     "completion": "2027-12-31",
+     "last_update": "2026-12-02",
+     "conditions": [
+      "Cancer"
+     ],
+     "enrollment": 214,
+     "interventions": [
+      "Durvalumab"
+     ],
+     "url": "https://clinicaltrials.gov/study/NCT05303532",
+     "role": "lead"
+    },
+    {
      "nct_id": "NCT05197192",
      "title": "A Phase-3-trial of Acalabrutinib, Obinutuzumab & Venetoclax Compared to Obinutuzumab and Venetoclax in Previously Untreated Patients With High Risk CLL",
      "area": "Oncology",
@@ -18484,32 +18510,6 @@
      ],
      "url": "https://clinicaltrials.gov/study/NCT05197192",
      "role": "partner"
-    },
-    {
-     "nct_id": "NCT05303532",
-     "title": "Roll Over StudY for Patients Who Have Completed a Previous Oncology Study With Durvalumab",
-     "area": "Oncology",
-     "sponsor": "AstraZeneca",
-     "sponsor_is_industry": true,
-     "collaborators": [],
-     "is_platform": false,
-     "status": "ENROLLING_BY_INVITATION",
-     "start_date": "2022-04-19",
-     "primary_completion": "2026-12-31",
-     "pc_type": "ESTIMATED",
-     "has_results": false,
-     "results_posted": null,
-     "completion": "2027-12-31",
-     "last_update": "2026-12-02",
-     "conditions": [
-      "Cancer"
-     ],
-     "enrollment": 214,
-     "interventions": [
-      "Durvalumab"
-     ],
-     "url": "https://clinicaltrials.gov/study/NCT05303532",
-     "role": "lead"
     },
     {
      "nct_id": "NCT05301842",
@@ -18746,6 +18746,34 @@
      "role": "partner"
     },
     {
+     "nct_id": "NCT05043090",
+     "title": "Savolitinib Plus Durvalumab Versus Sunitinib and Durvalumab Monotherapy in MET-Driven, Unresectable and Locally Advanced or Metastatic PRCC",
+     "area": "Oncology",
+     "sponsor": "AstraZeneca",
+     "sponsor_is_industry": true,
+     "collaborators": [],
+     "is_platform": false,
+     "status": "ACTIVE_NOT_RECRUITING",
+     "start_date": "2021-10-28",
+     "primary_completion": "2025-12-31",
+     "pc_type": "ACTUAL",
+     "has_results": false,
+     "results_posted": null,
+     "completion": "2027-02-01",
+     "last_update": "2026-10-21",
+     "conditions": [
+      "Papillary Renal Cell Carcinoma"
+     ],
+     "enrollment": 148,
+     "interventions": [
+      "savolitinib",
+      "durvalumab",
+      "sunitinib"
+     ],
+     "url": "https://clinicaltrials.gov/study/NCT05043090",
+     "role": "lead"
+    },
+    {
      "nct_id": "NCT05048797",
      "title": "A Study to Investigate the Efficacy and Safety of Trastuzumab Deruxtecan as the First Treatment Option for Unresectable, Locally Advanced/Metastatic Non-Small Cell Lung Cancer With HER2 Mutations",
      "area": "Oncology",
@@ -18775,34 +18803,6 @@
       "Pemetrexed"
      ],
      "url": "https://clinicaltrials.gov/study/NCT05048797",
-     "role": "lead"
-    },
-    {
-     "nct_id": "NCT05043090",
-     "title": "Savolitinib Plus Durvalumab Versus Sunitinib and Durvalumab Monotherapy in MET-Driven, Unresectable and Locally Advanced or Metastatic PRCC",
-     "area": "Oncology",
-     "sponsor": "AstraZeneca",
-     "sponsor_is_industry": true,
-     "collaborators": [],
-     "is_platform": false,
-     "status": "ACTIVE_NOT_RECRUITING",
-     "start_date": "2021-10-28",
-     "primary_completion": "2025-12-31",
-     "pc_type": "ACTUAL",
-     "has_results": false,
-     "results_posted": null,
-     "completion": "2027-02-01",
-     "last_update": "2026-10-21",
-     "conditions": [
-      "Papillary Renal Cell Carcinoma"
-     ],
-     "enrollment": 148,
-     "interventions": [
-      "savolitinib",
-      "durvalumab",
-      "sunitinib"
-     ],
-     "url": "https://clinicaltrials.gov/study/NCT05043090",
      "role": "lead"
     },
     {
@@ -20050,34 +20050,6 @@
      "role": "lead"
     },
     {
-     "nct_id": "NCT03703297",
-     "title": "Study of Durvalumab + Tremelimumab, Durvalumab, and Placebo in Limited Stage Small-Cell Lung Cancer in Patients Who Have Not Progressed Following Concurrent Chemoradiation Therapy",
-     "area": "Oncology",
-     "sponsor": "AstraZeneca",
-     "sponsor_is_industry": true,
-     "collaborators": [],
-     "is_platform": false,
-     "status": "ACTIVE_NOT_RECRUITING",
-     "start_date": "2018-09-27",
-     "primary_completion": "2024-01-15",
-     "pc_type": "ACTUAL",
-     "has_results": true,
-     "results_posted": "2025-08-01",
-     "completion": "2026-10-23",
-     "last_update": "2025-11-21",
-     "conditions": [
-      "Small Cell Lung Cancer"
-     ],
-     "enrollment": 730,
-     "interventions": [
-      "Durvalumab",
-      "Tremelimumab",
-      "Placebo"
-     ],
-     "url": "https://clinicaltrials.gov/study/NCT03703297",
-     "role": "lead"
-    },
-    {
      "nct_id": "NCT03682068",
      "title": "Study of Durvalumab Given With Chemotherapy, Durvalumab in Combination With Tremelimumab Given With Chemotherapy, or Chemotherapy in Patients With Unresectable Urothelial Cancer",
      "area": "Oncology",
@@ -20108,6 +20080,33 @@
      "role": "lead"
     },
     {
+     "nct_id": "NCT03521154",
+     "title": "A Global Study to Assess the Effects of Osimertinib Following Chemoradiation in Patients With Stage III Unresectable Non-small Cell Lung Cancer (LAURA)",
+     "area": "Oncology",
+     "sponsor": "AstraZeneca",
+     "sponsor_is_industry": true,
+     "collaborators": [],
+     "is_platform": false,
+     "status": "ACTIVE_NOT_RECRUITING",
+     "start_date": "2018-07-19",
+     "primary_completion": "2024-01-05",
+     "pc_type": "ACTUAL",
+     "has_results": true,
+     "results_posted": "2025-04-03",
+     "completion": "2027-10-29",
+     "last_update": "2026-08-04",
+     "conditions": [
+      "Non Small Cell Lung Cancer (Stage III)"
+     ],
+     "enrollment": 216,
+     "interventions": [
+      "Osimertinib 80mg/40mg",
+      "Placebo Osimertinib 80mg/40mg"
+     ],
+     "url": "https://clinicaltrials.gov/study/NCT03521154",
+     "role": "lead"
+    },
+    {
      "nct_id": "NCT03288532",
      "title": "Renal Adjuvant MultiPle Arm Randomised Trial",
      "area": "Oncology",
@@ -20135,33 +20134,6 @@
      ],
      "url": "https://clinicaltrials.gov/study/NCT03288532",
      "role": "partner"
-    },
-    {
-     "nct_id": "NCT03521154",
-     "title": "A Global Study to Assess the Effects of Osimertinib Following Chemoradiation in Patients With Stage III Unresectable Non-small Cell Lung Cancer (LAURA)",
-     "area": "Oncology",
-     "sponsor": "AstraZeneca",
-     "sponsor_is_industry": true,
-     "collaborators": [],
-     "is_platform": false,
-     "status": "ACTIVE_NOT_RECRUITING",
-     "start_date": "2018-07-19",
-     "primary_completion": "2024-01-05",
-     "pc_type": "ACTUAL",
-     "has_results": true,
-     "results_posted": "2025-04-03",
-     "completion": "2027-10-29",
-     "last_update": "2026-08-04",
-     "conditions": [
-      "Non Small Cell Lung Cancer (Stage III)"
-     ],
-     "enrollment": 216,
-     "interventions": [
-      "Osimertinib 80mg/40mg",
-      "Placebo Osimertinib 80mg/40mg"
-     ],
-     "url": "https://clinicaltrials.gov/study/NCT03521154",
-     "role": "lead"
     },
     {
      "nct_id": "NCT03528694",
@@ -20904,16 +20876,16 @@
     "Novartis",
     "Novartis Pharmaceuticals"
    ],
-   "market_cap": 286919689600.06696,
+   "market_cap": 284993285487.5565,
    "cap_bucket": "Large",
-   "price": 151.9199981689453,
+   "price": 150.89999389648438,
    "currency": "USD",
    "sector": "Drug Manufacturers - General",
    "rating": "buy",
    "rating_mean": 2.45455,
    "analyst_count": 10,
    "target_price": 162.1,
-   "upside_pct": 6.7,
+   "upside_pct": 7.4,
    "rating_spread": [
     3,
     3,
@@ -22153,16 +22125,16 @@
    "sponsor_names": [
     "Merck Sharp & Dohme LLC"
    ],
-   "market_cap": 340746262004.6931,
+   "market_cap": 340832554631.77246,
    "cap_bucket": "Large",
-   "price": 138.22000122070312,
+   "price": 138.2550048828125,
    "currency": "USD",
    "sector": "Drug Manufacturers - General",
    "rating": "buy",
    "rating_mean": 1.82143,
    "analyst_count": 26,
    "target_price": 161.38461,
-   "upside_pct": 16.8,
+   "upside_pct": 16.7,
    "rating_spread": [
     5,
     14,
@@ -23073,6 +23045,35 @@
      "role": "partner"
     },
     {
+     "nct_id": "NCT06697301",
+     "title": "Safety and Efficacy of EIK1001 in Combo With Pembro Versus Placebo and Pembro as First-Line Therapy in Patients With Advanced Melanoma.",
+     "area": "Oncology",
+     "sponsor": "Eikon Therapeutics",
+     "sponsor_is_industry": true,
+     "collaborators": [
+      "Merck Sharp & Dohme LLC"
+     ],
+     "is_platform": false,
+     "status": "RECRUITING",
+     "start_date": "2025-05-22",
+     "primary_completion": "2035-12",
+     "pc_type": "ESTIMATED",
+     "has_results": false,
+     "results_posted": null,
+     "completion": "2040-12",
+     "last_update": "2026-10-06",
+     "conditions": [
+      "Advanced Melanoma"
+     ],
+     "enrollment": 740,
+     "interventions": [
+      "EIK1001",
+      "Pembrolizumab (KEYTRUDA\u00ae )"
+     ],
+     "url": "https://clinicaltrials.gov/study/NCT06697301",
+     "role": "partner"
+    },
+    {
      "nct_id": "NCT06952504",
      "title": "A Study to Compare Sacituzumab Tirumotecan (MK-2870) in Combination With Pembrolizumab (MK-3475) Versus Pembrolizumab Alone as Treatment in Participants With Mismatch Repair Proficient Endometrial Cancer (MK-2870-033/TroFuse-033/GOG-3119/ENGOT-en29)",
      "area": "Oncology",
@@ -23102,35 +23103,6 @@
      ],
      "url": "https://clinicaltrials.gov/study/NCT06952504",
      "role": "lead"
-    },
-    {
-     "nct_id": "NCT06697301",
-     "title": "Safety and Efficacy of EIK1001 in Combo With Pembro Versus Placebo and Pembro as First-Line Therapy in Patients With Advanced Melanoma.",
-     "area": "Oncology",
-     "sponsor": "Eikon Therapeutics",
-     "sponsor_is_industry": true,
-     "collaborators": [
-      "Merck Sharp & Dohme LLC"
-     ],
-     "is_platform": false,
-     "status": "RECRUITING",
-     "start_date": "2025-05-22",
-     "primary_completion": "2035-12",
-     "pc_type": "ESTIMATED",
-     "has_results": false,
-     "results_posted": null,
-     "completion": "2040-12",
-     "last_update": "2026-10-06",
-     "conditions": [
-      "Advanced Melanoma"
-     ],
-     "enrollment": 740,
-     "interventions": [
-      "EIK1001",
-      "Pembrolizumab (KEYTRUDA\u00ae )"
-     ],
-     "url": "https://clinicaltrials.gov/study/NCT06697301",
-     "role": "partner"
     },
     {
      "nct_id": "NCT06697301",
@@ -25331,33 +25303,6 @@
      "role": "partner"
     },
     {
-     "nct_id": "NCT04199689",
-     "title": "Efficacy Against Oral Persistent Infection, Immunogenicity and Safety of the 9-valent Human Papillomavirus Vaccine (9vHPV) in Men Aged 20-45 Years (V503-049)",
-     "area": "Oncology",
-     "sponsor": "Merck Sharp & Dohme LLC",
-     "sponsor_is_industry": true,
-     "collaborators": [],
-     "is_platform": false,
-     "status": "ACTIVE_NOT_RECRUITING",
-     "start_date": "2020-02-27",
-     "primary_completion": "2026-11-02",
-     "pc_type": "ACTUAL",
-     "has_results": false,
-     "results_posted": null,
-     "completion": "2027-11-12",
-     "last_update": "2026-12-22",
-     "conditions": [
-      "Papillomavirus Infections"
-     ],
-     "enrollment": 6033,
-     "interventions": [
-      "9vHPV Vaccine",
-      "Placebo (Saline for Injection)"
-     ],
-     "url": "https://clinicaltrials.gov/study/NCT04199689",
-     "role": "lead"
-    },
-    {
      "nct_id": "NCT04195750",
      "title": "A Study of Belzutifan (MK-6482) Versus Everolimus in Participants With Advanced Renal Cell Carcinoma (MK-6482-005)",
      "area": "Oncology",
@@ -25382,6 +25327,33 @@
       "Everolimus"
      ],
      "url": "https://clinicaltrials.gov/study/NCT04195750",
+     "role": "lead"
+    },
+    {
+     "nct_id": "NCT04199689",
+     "title": "Efficacy Against Oral Persistent Infection, Immunogenicity and Safety of the 9-valent Human Papillomavirus Vaccine (9vHPV) in Men Aged 20-45 Years (V503-049)",
+     "area": "Oncology",
+     "sponsor": "Merck Sharp & Dohme LLC",
+     "sponsor_is_industry": true,
+     "collaborators": [],
+     "is_platform": false,
+     "status": "ACTIVE_NOT_RECRUITING",
+     "start_date": "2020-02-27",
+     "primary_completion": "2026-11-02",
+     "pc_type": "ACTUAL",
+     "has_results": false,
+     "results_posted": null,
+     "completion": "2027-11-12",
+     "last_update": "2026-12-22",
+     "conditions": [
+      "Papillomavirus Infections"
+     ],
+     "enrollment": 6033,
+     "interventions": [
+      "9vHPV Vaccine",
+      "Placebo (Saline for Injection)"
+     ],
+     "url": "https://clinicaltrials.gov/study/NCT04199689",
      "role": "lead"
     },
     {
@@ -25928,22 +25900,22 @@
   },
   {
    "ticker": "RHHBY",
-   "name": "Hoffmann-La Roche",
+   "name": "Genentech, Inc.",
    "cik": null,
    "sponsor_names": [
     "Genentech, Inc.",
     "Hoffmann-La Roche"
    ],
-   "market_cap": 379579276090.12683,
+   "market_cap": 375818540008.15216,
    "cap_bucket": "Large",
-   "price": 59.54999923706055,
+   "price": 58.959999084472656,
    "currency": "USD",
    "sector": "Drug Manufacturers - General",
    "rating": "hold",
    "rating_mean": 2.75,
    "analyst_count": 7,
    "target_price": 61.58571,
-   "upside_pct": 3.4,
+   "upside_pct": 4.5,
    "rating_spread": [
     1,
     1,
@@ -27830,16 +27802,16 @@
    "sponsor_names": [
     "AbbVie"
    ],
-   "market_cap": 518282761978.11676,
+   "market_cap": 521128652281.3285,
    "cap_bucket": "Large",
-   "price": 293.2099914550781,
+   "price": 294.82000732421875,
    "currency": "USD",
    "sector": "Drug Manufacturers - General",
    "rating": "buy",
    "rating_mean": 1.7,
    "analyst_count": 28,
    "target_price": 318.64285,
-   "upside_pct": 8.7,
+   "upside_pct": 8.1,
    "rating_spread": [
     8,
     16,
@@ -28194,14 +28166,14 @@
       "Roche Pharma AG"
      ],
      "is_platform": true,
-     "status": "RECRUITING",
+     "status": "ACTIVE_NOT_RECRUITING",
      "start_date": "2025-06-30",
      "primary_completion": "2031-04-01",
      "pc_type": "ESTIMATED",
      "has_results": false,
      "results_posted": null,
      "completion": "2031-04-01",
-     "last_update": "2026-12-28",
+     "last_update": "2026-12-29",
      "conditions": [
       "Chronic Lymphoid Leukemia"
      ],
@@ -28909,9 +28881,9 @@
     "Janssen, LP",
     "Johnson & Johnson"
    ],
-   "market_cap": 623806320983.0247,
+   "market_cap": 623746152919.4304,
    "cap_bucket": "Large",
-   "price": 259.1300048828125,
+   "price": 259.1050109863281,
    "currency": "USD",
    "sector": "Drug Manufacturers - General",
    "rating": "buy",
